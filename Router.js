@@ -1,5 +1,5 @@
 const express = require('express');
-const { addBlog, EditBlog, DeleteBlog, getBlog, blogDetail } = require('./Controller/BlogController');
+const { addBlog, EditBlog, DeleteBlog, getBlog, blogDetail, uploadImage } = require('./Controller/BlogController');
 const { upload } = require('./Upload');
 const { eventDetail, EditEvent, DeleteEvent, getEvent, addEvent } = require('./Controller/EventController');
 const { verifyUser } = require('./MiddleWare/MiddWare');
@@ -17,6 +17,10 @@ rout.get("/getBlog" ,getBlog )
 rout.delete("/DeleteBlog/:_id",verifyUser, DeleteBlog )
 rout.patch("/editBlog/:_id",verifyUser, upload.array("image", 5) , EditBlog )
 rout.get("/blogDetail/:_id", blogDetail )
+
+rout.post("/uploadImage", verifyUser, upload.single("image"), uploadImage);
+
+
 
 // event
 rout.post("/addEvent",verifyUser, upload.array("image", 5), addEvent )
