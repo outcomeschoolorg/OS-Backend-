@@ -24,36 +24,24 @@ const addBlog = async (req, res) => {
     }
 };
 
-const getBlog = async (req, res)=>{ 
-    try {
+const getBlog = (req, res)=>{ 
 
     outcomeSchoolBlog.find({ })
-        // .then(data => {
-        //     if (data) {
-        //         res.status(200).send({
-        //             status: true,
-        //             message: "successful in getting Blog ",
-        //             data
-        //         })
-        //     }
-        // }).catch(err => {
-        //     res.status(203).send({
-        //         status: false,
-        //         message: "No Blog cant be find",
-        //     })
-        // })
-
-         res.status(200).json({
-            status: true,
-            message: "Successful in getting Blogs",
-            data
-        });
-    } catch (err) {
-        res.status(500).json({
-            status: false,
-            message: "Unable to fetch blogs",
-        });
-    }
+        .then(data => {
+            if (data) {
+                
+                res.status(200).send({
+                    status: true,
+                    message: "successful in getting Blog ",
+                    data
+                })
+            }
+        }).catch(err => {
+            res.status(203).send({
+                status: false,
+                message: "No Blog cant be find",
+            })
+        })
 }
 
 const DeleteBlog = (req, res) => {
