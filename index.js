@@ -7,7 +7,7 @@ dotenv.config();
 
 const PORT = process.env.PORT || 5000;
 const app = express();
-const dbUri = process.env.URI || process.env.MONGODB_URI;
+const dbUri = process.env.URI;
 
 // Middlewares
 app.use(cors({ origin: "*" }));
