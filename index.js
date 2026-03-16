@@ -63,7 +63,7 @@ mongoose.set('strictQuery', true);
 
 const bootstrap = async () => {
   if (!dbUri) {
-    throw new Error('Missing DB connection string. Set URI or MONGODB_URI.');
+    throw new Error('Missing DB connection string. Set URI in environment variables.');
   }
 
   await mountPreworkRoutes();
