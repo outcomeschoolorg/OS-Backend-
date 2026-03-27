@@ -15,11 +15,11 @@ const questionSchema = new mongoose.Schema(
       type: String,
       required: true,
       enum: [
-        'Curiosity',
-        'Grit + Resilience',
-        'Critical Thinking',
-        'Attention to Detail',
-        'Growth Mindset + Coachability'
+        'Tenacity',
+        'Teamwork',
+        'Transformation',
+        'Training',
+        'Talent'
       ]
     },
     order: { type: Number, required: true, unique: true },
