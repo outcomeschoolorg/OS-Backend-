@@ -5,11 +5,34 @@ const mongoose = require('mongoose');
 
 dotenv.config(); // ← Move this to the top!
 
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 5001;
 const app = express();
 
 // Middlewares
-app.use(cors({ origin: "*" }));
+const normalizeOrigin = (value) => {
+  if (!value) return null;
+  return value.trim().replace(/^['"]|['"]$/g, "").replace(/\/$/, "");
+};
+
+const allowedOrigins = [
+  normalizeOrigin(process.env.CLIENT_URL),
+  normalizeOrigin(process.env.FRONTEND_URL),
+  normalizeOrigin(process.env.FrontendUrl),
+  "http://localhost:5173",
+].filter(Boolean);
+
+const corsOptions = {
+  origin(origin, callback) {
+    if (!origin || allowedOrigins.includes(origin)) {
+      return callback(null, true);
+    }
+    return callback(new Error(`CORS blocked for origin: ${origin}`));
+  },
+  credentials: true,
+};
+
+app.use(cors(corsOptions));
+app.options("/{*path}", cors(corsOptions));
 
 app.use(express.json());                    // Parse JSON bodies
 app.use(express.urlencoded({ extended: true })); // Parse ormData & URL-encoded bodies ← This fixes your error!
