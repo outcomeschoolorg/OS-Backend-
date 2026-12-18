@@ -1,6 +1,5 @@
-
-const nodemailer = require("nodemailer")
-const bcrypt = require('bcrypt');
+const nodemailer = require("nodemailer");
+const bcrypt = require("bcrypt");
 const dotenv = require("dotenv");
 const { compare } = require("bcrypt");
 const jwt = require("jsonwebtoken");
@@ -8,16 +7,34 @@ const adminOutCome = require("../Model/UserModel");
 
 dotenv.config();
 
+const buildAuthCookieOptions = () => ({
+  httpOnly: true,
+  sameSite: process.env.NODE_ENV === "production" ? "none" : "lax",
+  secure: process.env.NODE_ENV === "production",
+  maxAge: 12 * 60 * 60 * 1000,
+});
+
 const userRegister = async (req, res) => {
   try {
-    const { fullName, email,  password, role, education, job, hobbies, currentGoal, futureGoals, position } = req.body;
+    const {
+      fullName,
+      email,
+      password,
+      role,
+      education,
+      job,
+      hobbies,
+      currentGoal,
+      futureGoals,
+      position,
+    } = req.body;
 
     const existingUser = await adminOutCome.findOne({ $or: [{ email }] });
-    
+
     if (existingUser) {
       return res.status(400).json({
         status: false,
-        message: 'Email already exists'
+        message: "Email already exists",
       });
     }
 
@@ -32,105 +49,112 @@ const userRegister = async (req, res) => {
       hobbies,
       currentGoal,
       futureGoals,
-      position
+      position,
     });
 
     await user.save();
 
-
     res.status(201).json({
       status: true,
-      message: 'Account created successfully',
+      message: "Account created successfully",
     });
   } catch (err) {
     console.error(err);
     res.status(500).json({
       status: false,
-      message: 'Server error',
+      message: "Server error",
     });
   }
 };
 
-
 const adminLogin = (req, res) => {
-    const { email, password } = req.body;
+  const { email, password } = req.body;
 
-    adminOutCome.findOne({ email })
-        .select("+password")
-        .exec()
-        .then(async data => {
-            if (data) {
-                try {
-                    const validPassword = await compare(password, data.password);
-                    if (validPassword) {
-                        const token = jwt.sign(
-                            {
-                                email: data.email,
-                                _id: data._id
-                            },
-                            process.env.JWT_SECRET,
-                            { expiresIn: "12h" }
-                        );
-                        data.password = ""; 
-                        res.status(201).json({
-                            token,
-                            status: true,
-                            message: "Login Successful",
-                            data
-                        });
-                    } else {
-                        res.status(203).json({
-                            status: false,
-                            message: " Password is incorrect"
-                        });
-                    }
-                } catch (error) {
-                    console.error(error);
-                    res.status(203).json({
-                        status: false,
-                        message: "An error occurred while processing your request"
-                    });
-                }
-            } else {
-                res.status(203).json({
-                    status: false,
-                    message: "Email does not match any account"
-                });
-            }
-        })
-        .catch(err => {
-            console.error(err);
-            res.status(203).json({
-                status: false,
-                message: "An error occurred while processing your request"
+  adminOutCome
+    .findOne({ email })
+    .select("+password")
+    .exec()
+    .then(async (data) => {
+      if (data) {
+        try {
+          const validPassword = await compare(password, data.password);
+          if (validPassword) {
+            const token = jwt.sign(
+              {
+                email: data.email,
+                _id: data._id,
+              },
+              process.env.JWT_SECRET,
+              { expiresIn: "12h" },
+            );
+            data.password = "";
+            res.cookie("os_token", token, buildAuthCookieOptions());
+            res.status(201).json({
+              status: true,
+              message: "Login Successful",
+              data,
             });
+          } else {
+            res.status(203).json({
+              status: false,
+              message: " Password is incorrect",
+            });
+          }
+        } catch (error) {
+          console.error(error);
+          res.status(203).json({
+            status: false,
+            message: "An error occurred while processing your request",
+          });
+        }
+      } else {
+        res.status(203).json({
+          status: false,
+          message: "Email does not match any account",
         });
-
-}
+      }
+    })
+    .catch((err) => {
+      console.error(err);
+      res.status(203).json({
+        status: false,
+        message: "An error occurred while processing your request",
+      });
+    });
+};
 
 const getUser = async (req, res) => {
-    let data = await jwt.verify(req.headers.authorization, process.env.JWT_SECRET);
+  if (!req.user?._id) {
+    res.send({ message: "Invalid token", status: false });
+  } else {
+    adminOutCome
+      .findById(req.user._id)
+      .then((data) => {
+        res.status(200).json({
+          status: true,
+          data,
+          message: "User profile fetched",
+        });
+      })
+      .catch((err) => {
+        res.status(200).json({
+          status: false,
+          message: "An error occurres when fetching user profile",
+        });
+        console.log(err, "Problem getting user");
+      });
+  }
+};
 
-    if (!data) {
-        res.send({ message: "Invalid token", status: false })
-    } else {
-        adminOutCome.findById(data._id)
-            .then(data => {
-                res.status(200).json({
-                    status: true,
-                    data,
-                    message: "User profile fetched"
-                })
-            })
-            .catch(err => {
-                res.status(200).json({
-                    status: false,
-                    message: "An error occurres when fetching user profile"
-                })
-                console.log(err, "Problem getting user");
-            })
-    }
-}
+const adminLogout = (req, res) => {
+  const { maxAge, ...cookieOptions } = buildAuthCookieOptions();
+  res.clearCookie("os_token", cookieOptions);
+
+  res.status(200).json({
+    status: true,
+    message: "Logout successful",
+  });
+};
 
 // admin adding management people
 
@@ -164,24 +188,25 @@ const getManagement = async (req, res) => {
 };
 
 const DeleteManagement = (req, res) => {
-    const { _id } = req.params;
+  const { _id } = req.params;
 
-    adminOutCome.deleteOne({ _id })
+  adminOutCome
+    .deleteOne({ _id })
 
-        .then(data => {
-            res.status(201).json({
-                status: true,
-                message: "Management deleted successfully.",
-                data
-            })
-        })
-        .catch(err => {
-            res.status(203).json({
-                status: false,
-                message: "Error in deleting a Management",
-            })
-        })
-}
+    .then((data) => {
+      res.status(201).json({
+        status: true,
+        message: "Management deleted successfully.",
+        data,
+      });
+    })
+    .catch((err) => {
+      res.status(203).json({
+        status: false,
+        message: "Error in deleting a Management",
+      });
+    });
+};
 
 const getStudents = async (req, res) => {
   try {
@@ -242,44 +267,45 @@ const getInstructor = async (req, res) => {
 };
 
 const deleteStudent = (req, res) => {
-    const { _id } = req.params;
+  const { _id } = req.params;
 
-    adminOutCome.deleteOne({ _id })
+  adminOutCome
+    .deleteOne({ _id })
 
-        .then(data => {
-            res.status(201).json({
-                status: true,
-                message: "Student deleted successfully.",
-                data
-            })
-        })
-        .catch(err => {
-            res.status(203).json({
-                status: false,
-                message: "Error in deleting a Student",
-            })
-        })
-}
+    .then((data) => {
+      res.status(201).json({
+        status: true,
+        message: "Student deleted successfully.",
+        data,
+      });
+    })
+    .catch((err) => {
+      res.status(203).json({
+        status: false,
+        message: "Error in deleting a Student",
+      });
+    });
+};
 const deleteInstructor = (req, res) => {
-    const { _id } = req.params;
+  const { _id } = req.params;
 
-    adminOutCome.deleteOne({ _id })
+  adminOutCome
+    .deleteOne({ _id })
 
-        .then(data => {
-            res.status(201).json({
-                status: true,
-                message: "Instructor deleted successfully.",
-                data
-            })
-        })
-        .catch(err => {
-            res.status(203).json({
-                status: false,
-                message: "Error in deleting a Instructor",
-            })
-        })
-}
-
+    .then((data) => {
+      res.status(201).json({
+        status: true,
+        message: "Instructor deleted successfully.",
+        data,
+      });
+    })
+    .catch((err) => {
+      res.status(203).json({
+        status: false,
+        message: "Error in deleting a Instructor",
+      });
+    });
+};
 
 const editManagement = async (req, res) => {
   try {
@@ -289,7 +315,7 @@ const editManagement = async (req, res) => {
       fullName,
       email,
       password, // This may be empty or undefined
-      role , // Keep role fixed or allow only valid ones
+      role, // Keep role fixed or allow only valid ones
       education,
       job,
       hobbies,
@@ -322,7 +348,7 @@ const editManagement = async (req, res) => {
     const updatedUser = await adminOutCome.findByIdAndUpdate(
       _id,
       updateData,
-      { new: true, runValidators: true } // Returns updated doc + validates
+      { new: true, runValidators: true }, // Returns updated doc + validates
     );
 
     if (!updatedUser) {
@@ -346,7 +372,6 @@ const editManagement = async (req, res) => {
     });
   }
 };
-
 
 const getStudentDetails = async (req, res) => {
   try {
@@ -454,12 +479,18 @@ const getInstructorDetails = async (req, res) => {
   }
 };
 
-
-
-
-
-
-
-
-
-module.exports = { userRegister, adminLogin, getUser, getManagement, DeleteManagement, editManagement, getStudents, deleteStudent, deleteInstructor, getInstructor, getStudentDetails , getInstructorDetails}
+module.exports = {
+  userRegister,
+  adminLogin,
+  adminLogout,
+  getUser,
+  getManagement,
+  DeleteManagement,
+  editManagement,
+  getStudents,
+  deleteStudent,
+  deleteInstructor,
+  getInstructor,
+  getStudentDetails,
+  getInstructorDetails,
+};

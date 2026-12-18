@@ -3,7 +3,7 @@ const { addBlog, EditBlog, DeleteBlog, getBlog, blogDetail, uploadImage } = requ
 const { upload } = require('./Upload');
 const { eventDetail, EditEvent, DeleteEvent, getEvent, addEvent } = require('./Controller/EventController');
 const { verifyUser } = require('./MiddleWare/MiddWare');
-const { userRegister, adminLogin, getUser, getManagement, DeleteManagement, editManagement, getStudents, deleteStudent, deleteInstructor, getInstructor, getStudentDetails, getInstructorDetails } = require('./Controller/UserController');
+const { userRegister, adminLogin, adminLogout, getUser, getManagement, DeleteManagement, editManagement, getStudents, deleteStudent, deleteInstructor, getInstructor, getStudentDetails, getInstructorDetails } = require('./Controller/UserController');
 const { userVolunteer, getVolunteerDetails, getAllVolunteers, deleteVolunteer } = require('./Controller/VolunteerController');
 const { userCareerQuiz, getCareerQuizDetails, getAllCareerQuiz, deleteCareerQuiz } = require('./Controller/CareerQuizController');
 const { userContact, getContactDetails, getAllContact, deleteContact } = require('./Controller/ContactController');
@@ -33,6 +33,7 @@ rout.get("/eventDetail/:_id",  eventDetail )
 //  
 rout.post("/userRegister", userRegister )
 rout.post("/login", adminLogin )
+rout.post("/logout", adminLogout )
 rout.get("/getUser",verifyUser ,getUser )
 
 //getting the new adding management
