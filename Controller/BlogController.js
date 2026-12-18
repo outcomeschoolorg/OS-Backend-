@@ -24,10 +24,12 @@ const addBlog = async (req, res) => {
     }
 };
 
-const getBlog = (req, res)=>{   
+const getBlog = (req, res)=>{ 
+
     outcomeSchoolBlog.find({ })
         .then(data => {
             if (data) {
+                
                 res.status(200).send({
                     status: true,
                     message: "successful in getting Blog ",
@@ -62,26 +64,68 @@ const DeleteBlog = (req, res) => {
         })
 }
 
-const EditBlog =(req,res)=>{
-    const { _id } = req.params;
-    const { title, blog, location, time, date } = req.body;
-    const imageUrls = req.files.map((file) => file.path);
+// const EditBlog =(req,res)=>{
+//     const { _id } = req.params;
+//     const { title, blog, location, time, date } = req.body;
+//     const imageUrls = req.files.map((file) => file.path);
    
-    outcomeSchoolBlog.findByIdAndUpdate(_id,{ title, blog, location, time, date, image: imageUrls })
-        .then(data => {
-            res.status(201).json({
-                status: true,
-                message: "Blog Editing successful",
-                // data
+//     outcomeSchoolBlog.findByIdAndUpdate(_id,{ title, blog, location, time, date, image: imageUrls })
+//         .then(data => {
+//             res.status(201).json({
+//                 status: true,
+//                 message: "Blog Editing successful",
+//             })
+//         }).catch(err => {
+//             res.status(203).json({
+//                 status: false,
+//                 message: "An error in blog edting "
+//             })
+//         })
+// }
 
-            })
-        }).catch(err => {
-            res.status(203).json({
-                status: false,
-                message: "An error in blog edting "
-            })
-        })
-}
+const EditBlog = async (req, res) => {
+    const { _id } = req.params;
+    const { title, blog, location, time, date, existingImages } = req.body;
+    
+    try {
+        // Get existing blog to merge images
+        const existingBlog = await outcomeSchoolBlog.findById(_id);
+        
+        // Handle new uploaded images
+        const newImageUrls = req.files ? req.files.map((file) => file.path) : [];
+        
+        // Parse existing images from request (if any)
+        let existingImageUrls = [];
+        if (existingImages) {
+            existingImageUrls = typeof existingImages === 'string' 
+                ? JSON.parse(existingImages) 
+                : existingImages;
+        }
+        
+        // Combine existing and new images
+        const allImages = [...existingImageUrls, ...newImageUrls];
+
+        await outcomeSchoolBlog.findByIdAndUpdate(_id, { 
+            title, 
+            blog, 
+            location, 
+            time, 
+            date, 
+            image: allImages 
+        });
+
+        res.status(200).json({
+            status: true,
+            message: "Blog updated successfully",
+        });
+    } catch (err) {
+        console.error(err);
+        res.status(500).json({
+            status: false,
+            message: "Error in blog editing"
+        });
+    }
+};
 
 const blogDetail = (req, res)=>{
 
@@ -104,4 +148,30 @@ const blogDetail = (req, res)=>{
         })
 }
 
-module.exports = {addBlog, getBlog, DeleteBlog, EditBlog, blogDetail}
+const uploadImage = async (req, res) => {
+    try {
+        if (!req.file) {
+            return res.status(400).json({
+                status: false,
+                message: "No image uploaded"
+            });
+        }
+
+        // req.file.path contains the Cloudinary URL
+        const imageUrl = req.file.path;
+
+        res.status(200).json({
+            status: true,
+            url: imageUrl,
+            message: "Image uploaded successfully"
+        });
+    } catch (error) {
+        console.error(error);
+        res.status(500).json({
+            status: false,
+            message: "Failed to upload image"
+        });
+    }
+};
+
+module.exports = {addBlog, getBlog, DeleteBlog, EditBlog, blogDetail, uploadImage}

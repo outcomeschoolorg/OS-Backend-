@@ -1,0 +1,5752 @@
+[
+  {
+    "order": 1,
+    "coreArea": "Tenacity",
+    "prompt": "You start a coding assignment and get stuck after 20 minutes. What do you do?",
+    "options": [
+      {
+        "text": "Stop and wait for the next class",
+        "value": 0
+      },
+      {
+        "text": "Skip the hard part and move on",
+        "value": 0
+      },
+      {
+        "text": "Try again, review notes, and ask for help if needed",
+        "value": 1
+      },
+      {
+        "text": "Decide coding may not be for you",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 2,
+    "coreArea": "Tenacity",
+    "prompt": "A class project feels harder than you expected. What is your response?",
+    "options": [
+      {
+        "text": "Drop the project",
+        "value": 0
+      },
+      {
+        "text": "Break it into smaller steps and keep working",
+        "value": 1
+      },
+      {
+        "text": "Wait for someone else to solve it",
+        "value": 0
+      },
+      {
+        "text": "Do only the easiest part",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 3,
+    "coreArea": "Tenacity",
+    "prompt": "You receive feedback that your work is incomplete. What do you do?",
+    "options": [
+      {
+        "text": "Review it carefully and improve the work",
+        "value": 1
+      },
+      {
+        "text": "Ignore the feedback",
+        "value": 0
+      },
+      {
+        "text": "Feel offended and stop trying",
+        "value": 0
+      },
+      {
+        "text": "Submit the same work again",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 4,
+    "coreArea": "Tenacity",
+    "prompt": "You are balancing family, work, and classes. How do you manage your tech program tasks?",
+    "options": [
+      {
+        "text": "I do them only when I feel like it",
+        "value": 0
+      },
+      {
+        "text": "I create a plan and protect study time",
+        "value": 1
+      },
+      {
+        "text": "I wait until deadlines are near",
+        "value": 0
+      },
+      {
+        "text": "I usually miss them",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 5,
+    "coreArea": "Tenacity",
+    "prompt": "You miss one live class because of an emergency. What do you do next?",
+    "options": [
+      {
+        "text": "Assume you cannot catch up",
+        "value": 0
+      },
+      {
+        "text": "Contact the instructor, get materials, and make a catch-up plan",
+        "value": 1
+      },
+      {
+        "text": "Wait and hope the next class explains everything again",
+        "value": 0
+      },
+      {
+        "text": "Drop the course",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 6,
+    "coreArea": "Tenacity",
+    "prompt": "A new software tool feels confusing. What do you do?",
+    "options": [
+      {
+        "text": "Avoid using it",
+        "value": 0
+      },
+      {
+        "text": "Watch tutorials, practice, and keep learning",
+        "value": 1
+      },
+      {
+        "text": "Complain that it is too hard",
+        "value": 0
+      },
+      {
+        "text": "Ask someone to do it for you",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 7,
+    "coreArea": "Tenacity",
+    "prompt": "Your internet goes out during class. What is the best response?",
+    "options": [
+      {
+        "text": "Give up for the day",
+        "value": 0
+      },
+      {
+        "text": "Rejoin as soon as possible and inform the instructor",
+        "value": 1
+      },
+      {
+        "text": "Say nothing and disappear",
+        "value": 0
+      },
+      {
+        "text": "Decide the class is unfair",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 8,
+    "coreArea": "Tenacity",
+    "prompt": "You are asked to revise your project for the third time. What do you think?",
+    "options": [
+      {
+        "text": "“This is pointless”",
+        "value": 0
+      },
+      {
+        "text": "“Each revision will make me better”",
+        "value": 1
+      },
+      {
+        "text": "“I should just quit”",
+        "value": 0
+      },
+      {
+        "text": "“The instructor is too demanding”",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 9,
+    "coreArea": "Tenacity",
+    "prompt": "You see classmates learning faster than you. What do you do?",
+    "options": [
+      {
+        "text": "Compare yourself and stop trying",
+        "value": 0
+      },
+      {
+        "text": "Focus on your progress and keep practicing",
+        "value": 1
+      },
+      {
+        "text": "Copy their work",
+        "value": 0
+      },
+      {
+        "text": "Skip challenging tasks",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 10,
+    "coreArea": "Tenacity",
+    "prompt": "A task takes longer than expected. How do you respond?",
+    "options": [
+      {
+        "text": "Leave it unfinished",
+        "value": 0
+      },
+      {
+        "text": "Adjust your schedule and complete it",
+        "value": 1
+      },
+      {
+        "text": "Blame the task instructions",
+        "value": 0
+      },
+      {
+        "text": "Submit low effort work",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 11,
+    "coreArea": "Tenacity",
+    "prompt": "You do not understand part of a lesson. What do you do?",
+    "options": [
+      {
+        "text": "Stay quiet and hope it becomes clear later",
+        "value": 0
+      },
+      {
+        "text": "Ask questions and seek clarification",
+        "value": 1
+      },
+      {
+        "text": "Pretend you understand",
+        "value": 0
+      },
+      {
+        "text": "Stop paying attention",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 12,
+    "coreArea": "Tenacity",
+    "prompt": "You have an assignment due tomorrow but feel tired. What do you do?",
+    "options": [
+      {
+        "text": "Ignore it and accept the consequence",
+        "value": 0
+      },
+      {
+        "text": "Complete as much as possible and submit on time",
+        "value": 1
+      },
+      {
+        "text": "Sleep and hope for extra time",
+        "value": 0
+      },
+      {
+        "text": "Turn in nothing",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 13,
+    "coreArea": "Tenacity",
+    "prompt": "You start learning Python and make several mistakes. What does that mean to you?",
+    "options": [
+      {
+        "text": "You are bad at tech",
+        "value": 0
+      },
+      {
+        "text": "Mistakes are part of learning",
+        "value": 1
+      },
+      {
+        "text": "The program is not worth it",
+        "value": 0
+      },
+      {
+        "text": "Other people are just smarter",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 14,
+    "coreArea": "Tenacity",
+    "prompt": "A teammate is not pulling their weight. What do you do?",
+    "options": [
+      {
+        "text": "Stop doing your part too",
+        "value": 0
+      },
+      {
+        "text": "Communicate, document progress, and keep contributing",
+        "value": 1
+      },
+      {
+        "text": "Complain to everyone except the teammate",
+        "value": 0
+      },
+      {
+        "text": "Abandon the team project",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 15,
+    "coreArea": "Tenacity",
+    "prompt": "Your code does not work after several tries. What is your next step?",
+    "options": [
+      {
+        "text": "Quit the problem",
+        "value": 0
+      },
+      {
+        "text": "Debug step by step and test possible fixes",
+        "value": 1
+      },
+      {
+        "text": "Delete everything immediately",
+        "value": 0
+      },
+      {
+        "text": "Wait until someone else solves it",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 16,
+    "coreArea": "Tenacity",
+    "prompt": "You are given optional extra practice. What do you usually do?",
+    "options": [
+      {
+        "text": "Ignore it",
+        "value": 0
+      },
+      {
+        "text": "Use it if it helps strengthen your skills",
+        "value": 1
+      },
+      {
+        "text": "Do it only if forced",
+        "value": 0
+      },
+      {
+        "text": "Copy someone else’s answers",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 17,
+    "coreArea": "Tenacity",
+    "prompt": "You have never presented a project before. What do you do?",
+    "options": [
+      {
+        "text": "Refuse to present",
+        "value": 0
+      },
+      {
+        "text": "Practice, prepare, and do your best",
+        "value": 1
+      },
+      {
+        "text": "Let others speak for you without trying",
+        "value": 0
+      },
+      {
+        "text": "Skip demo day",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 18,
+    "coreArea": "Tenacity",
+    "prompt": "Your first project gets low marks. What is your response?",
+    "options": [
+      {
+        "text": "Decide the program is not for you",
+        "value": 0
+      },
+      {
+        "text": "Learn from it and aim to improve on the next one",
+        "value": 1
+      },
+      {
+        "text": "Blame the reviewer",
+        "value": 0
+      },
+      {
+        "text": "Stop submitting work",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 19,
+    "coreArea": "Tenacity",
+    "prompt": "A deadline is moved up. What do you do?",
+    "options": [
+      {
+        "text": "Panic and quit",
+        "value": 0
+      },
+      {
+        "text": "Reprioritize and start immediately",
+        "value": 1
+      },
+      {
+        "text": "Ignore it",
+        "value": 0
+      },
+      {
+        "text": "Wait until someone reminds you",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 20,
+    "coreArea": "Tenacity",
+    "prompt": "Your instructor challenges your idea and asks for stronger reasoning. What do you do?",
+    "options": [
+      {
+        "text": "Get defensive",
+        "value": 0
+      },
+      {
+        "text": "Reflect, strengthen your reasoning, and improve the project",
+        "value": 1
+      },
+      {
+        "text": "Refuse to change anything",
+        "value": 0
+      },
+      {
+        "text": "Give up on the idea entirely",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 21,
+    "coreArea": "Tenacity",
+    "prompt": "You find a topic boring but still required. What do you do?",
+    "options": [
+      {
+        "text": "Skip it",
+        "value": 0
+      },
+      {
+        "text": "Complete it because it is part of your growth",
+        "value": 1
+      },
+      {
+        "text": "Do the bare minimum without learning",
+        "value": 0
+      },
+      {
+        "text": "Complain and stop trying",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 22,
+    "coreArea": "Tenacity",
+    "prompt": "You need help, but asking feels uncomfortable. What do you do?",
+    "options": [
+      {
+        "text": "Struggle silently until you fall behind",
+        "value": 0
+      },
+      {
+        "text": "Ask for help early",
+        "value": 1
+      },
+      {
+        "text": "Pretend everything is fine",
+        "value": 0
+      },
+      {
+        "text": "Stop attending",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 23,
+    "coreArea": "Tenacity",
+    "prompt": "You are asked to learn a new concept on your own before class. What do you do?",
+    "options": [
+      {
+        "text": "Ignore it",
+        "value": 0
+      },
+      {
+        "text": "Try your best and come prepared",
+        "value": 1
+      },
+      {
+        "text": "Wait for others to explain it later",
+        "value": 0
+      },
+      {
+        "text": "Assume it is optional even when it is not",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 24,
+    "coreArea": "Tenacity",
+    "prompt": "You get rejected from a previous opportunity. How do you usually respond?",
+    "options": [
+      {
+        "text": "Stop applying for things",
+        "value": 0
+      },
+      {
+        "text": "Reflect, improve, and try again",
+        "value": 1
+      },
+      {
+        "text": "Say opportunities are rigged",
+        "value": 0
+      },
+      {
+        "text": "Avoid future challenges",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 25,
+    "coreArea": "Tenacity",
+    "prompt": "You have two assignments due in the same week. What do you do?",
+    "options": [
+      {
+        "text": "Do neither",
+        "value": 0
+      },
+      {
+        "text": "Prioritize and create a plan",
+        "value": 1
+      },
+      {
+        "text": "Wait until the last minute for both",
+        "value": 0
+      },
+      {
+        "text": "Submit random work",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 26,
+    "coreArea": "Tenacity",
+    "prompt": "A classmate understands something you do not. What do you do?",
+    "options": [
+      {
+        "text": "Feel embarrassed and withdraw",
+        "value": 0
+      },
+      {
+        "text": "Learn from them and keep going",
+        "value": 1
+      },
+      {
+        "text": "Pretend not to care",
+        "value": 0
+      },
+      {
+        "text": "Stop participating",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 27,
+    "coreArea": "Tenacity",
+    "prompt": "Your project crashes before submission. What do you do?",
+    "options": [
+      {
+        "text": "Give up and submit nothing",
+        "value": 0
+      },
+      {
+        "text": "Stay calm, troubleshoot, and communicate if needed",
+        "value": 1
+      },
+      {
+        "text": "Hide the problem",
+        "value": 0
+      },
+      {
+        "text": "Say it was impossible",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 28,
+    "coreArea": "Tenacity",
+    "prompt": "You are behind in class. What is your best move?",
+    "options": [
+      {
+        "text": "Disappear because catching up feels hard",
+        "value": 0
+      },
+      {
+        "text": "Make a catch-up plan and take action",
+        "value": 1
+      },
+      {
+        "text": "Wait for the next term",
+        "value": 0
+      },
+      {
+        "text": "Blame the course pace",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 29,
+    "coreArea": "Tenacity",
+    "prompt": "A mentor gives you direct feedback that your communication needs work. What do you do?",
+    "options": [
+      {
+        "text": "Ignore it",
+        "value": 0
+      },
+      {
+        "text": "Accept it and work on improving",
+        "value": 1
+      },
+      {
+        "text": "Avoid the mentor",
+        "value": 0
+      },
+      {
+        "text": "Assume they do not like you",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 30,
+    "coreArea": "Tenacity",
+    "prompt": "You feel overwhelmed by a long-term project. What helps most?",
+    "options": [
+      {
+        "text": "Doing nothing",
+        "value": 0
+      },
+      {
+        "text": "Breaking it into daily tasks",
+        "value": 1
+      },
+      {
+        "text": "Complaining about the deadline",
+        "value": 0
+      },
+      {
+        "text": "Waiting for motivation to magically appear",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 31,
+    "coreArea": "Tenacity",
+    "prompt": "A new lesson introduces unfamiliar terms. What do you do?",
+    "options": [
+      {
+        "text": "Stop engaging",
+        "value": 0
+      },
+      {
+        "text": "Write them down, review them, and keep learning",
+        "value": 1
+      },
+      {
+        "text": "Decide the program is too advanced",
+        "value": 0
+      },
+      {
+        "text": "Tune out",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 32,
+    "coreArea": "Tenacity",
+    "prompt": "You make a public mistake during a demo. What do you do?",
+    "options": [
+      {
+        "text": "Freeze and quit",
+        "value": 0
+      },
+      {
+        "text": "Recover, explain calmly, and continue",
+        "value": 1
+      },
+      {
+        "text": "Blame the technology immediately",
+        "value": 0
+      },
+      {
+        "text": "Walk away",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 33,
+    "coreArea": "Tenacity",
+    "prompt": "You do not get instant results after weeks of practice. What do you do?",
+    "options": [
+      {
+        "text": "Assume effort does not matter",
+        "value": 0
+      },
+      {
+        "text": "Keep practicing and trust steady growth",
+        "value": 1
+      },
+      {
+        "text": "Switch goals every week",
+        "value": 0
+      },
+      {
+        "text": "Stop showing up",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 34,
+    "coreArea": "Tenacity",
+    "prompt": "Your family responsibilities increase during the program. What do you do?",
+    "options": [
+      {
+        "text": "Say nothing and disappear",
+        "value": 0
+      },
+      {
+        "text": "Communicate early and adjust your plan",
+        "value": 1
+      },
+      {
+        "text": "Miss everything without notice",
+        "value": 0
+      },
+      {
+        "text": "Drop out immediately without exploring support",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 35,
+    "coreArea": "Tenacity",
+    "prompt": "A technical problem keeps happening. What is the strongest response?",
+    "options": [
+      {
+        "text": "Say it is impossible",
+        "value": 0
+      },
+      {
+        "text": "Document the issue and try multiple solutions",
+        "value": 1
+      },
+      {
+        "text": "Ignore it",
+        "value": 0
+      },
+      {
+        "text": "Start over every time without learning anything",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 36,
+    "coreArea": "Tenacity",
+    "prompt": "You are asked to collaborate with people who work differently than you. What do you do?",
+    "options": [
+      {
+        "text": "Refuse to adapt",
+        "value": 0
+      },
+      {
+        "text": "Stay respectful and find a way to work together",
+        "value": 1
+      },
+      {
+        "text": "Avoid the group",
+        "value": 0
+      },
+      {
+        "text": "Let conflict ruin the task",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 37,
+    "coreArea": "Tenacity",
+    "prompt": "When learning something difficult, what motivates you most?",
+    "options": [
+      {
+        "text": "Only easy success",
+        "value": 0
+      },
+      {
+        "text": "Growth, progress, and long-term opportunity",
+        "value": 1
+      },
+      {
+        "text": "Avoiding all discomfort",
+        "value": 0
+      },
+      {
+        "text": "Looking better than others",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 38,
+    "coreArea": "Tenacity",
+    "prompt": "You have one hour free before class. How do you use it?",
+    "options": [
+      {
+        "text": "Scroll and do nothing related to class",
+        "value": 0
+      },
+      {
+        "text": "Review notes, prepare questions, or practice",
+        "value": 1
+      },
+      {
+        "text": "Wait until class starts to think about it",
+        "value": 0
+      },
+      {
+        "text": "Skip preparation every time",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 39,
+    "coreArea": "Tenacity",
+    "prompt": "A problem has no obvious solution at first. What do you do?",
+    "options": [
+      {
+        "text": "Quit quickly",
+        "value": 0
+      },
+      {
+        "text": "Explore different approaches until you make progress",
+        "value": 1
+      },
+      {
+        "text": "Assume the instructions are wrong",
+        "value": 0
+      },
+      {
+        "text": "Let someone else take over",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 40,
+    "coreArea": "Tenacity",
+    "prompt": "You are told the program is demanding. What is your mindset?",
+    "options": [
+      {
+        "text": "“I should only do it if it feels easy”",
+        "value": 0
+      },
+      {
+        "text": "“Challenge is part of meaningful growth”",
+        "value": 1
+      },
+      {
+        "text": "“Demanding means unfair”",
+        "value": 0
+      },
+      {
+        "text": "“I will try only when I feel perfect”",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 41,
+    "coreArea": "Tenacity",
+    "prompt": "You submit something and later realize it could be better. What do you do?",
+    "options": [
+      {
+        "text": "Leave it forever",
+        "value": 0
+      },
+      {
+        "text": "Learn from it and improve the next version",
+        "value": 1
+      },
+      {
+        "text": "Get discouraged",
+        "value": 0
+      },
+      {
+        "text": "Stop caring",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 42,
+    "coreArea": "Tenacity",
+    "prompt": "A course requirement seems outside your comfort zone. What do you do?",
+    "options": [
+      {
+        "text": "Avoid it completely",
+        "value": 0
+      },
+      {
+        "text": "Try it and build confidence through action",
+        "value": 1
+      },
+      {
+        "text": "Ask to be excused without trying",
+        "value": 0
+      },
+      {
+        "text": "Decide you are not capable",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 43,
+    "coreArea": "Tenacity",
+    "prompt": "You are assigned a problem you have never seen before. What do you do first?",
+    "options": [
+      {
+        "text": "Say you cannot do it",
+        "value": 0
+      },
+      {
+        "text": "Read carefully, identify what you know, and start somewhere",
+        "value": 1
+      },
+      {
+        "text": "Wait until someone gives you the answer",
+        "value": 0
+      },
+      {
+        "text": "Skip it",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 44,
+    "coreArea": "Tenacity",
+    "prompt": "A mentor tells you improvement will take time. What do you think?",
+    "options": [
+      {
+        "text": "That means it is not worth doing",
+        "value": 0
+      },
+      {
+        "text": "That is normal, and I should stay consistent",
+        "value": 1
+      },
+      {
+        "text": "That sounds discouraging",
+        "value": 0
+      },
+      {
+        "text": "That means others have an advantage",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 45,
+    "coreArea": "Tenacity",
+    "prompt": "Your first attempt fails. What is the best next step?",
+    "options": [
+      {
+        "text": "Avoid a second attempt",
+        "value": 0
+      },
+      {
+        "text": "Review what went wrong and try again",
+        "value": 1
+      },
+      {
+        "text": "Blame the assignment",
+        "value": 0
+      },
+      {
+        "text": "Move on without learning",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 46,
+    "coreArea": "Tenacity",
+    "prompt": "A class requires strong attendance and homework consistency. How do you respond?",
+    "options": [
+      {
+        "text": "I will participate only when convenient",
+        "value": 0
+      },
+      {
+        "text": "I will organize my schedule and commit",
+        "value": 1
+      },
+      {
+        "text": "I will decide week by week without planning",
+        "value": 0
+      },
+      {
+        "text": "I probably will not take it seriously",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 47,
+    "coreArea": "Tenacity",
+    "prompt": "You feel slow compared to others in class. What is the healthiest response?",
+    "options": [
+      {
+        "text": "Quit because you are behind",
+        "value": 0
+      },
+      {
+        "text": "Keep learning at your pace and stay consistent",
+        "value": 1
+      },
+      {
+        "text": "Copy others to look fast",
+        "value": 0
+      },
+      {
+        "text": "Avoid class participation",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 48,
+    "coreArea": "Tenacity",
+    "prompt": "You have limited resources but still want to succeed in tech. What mindset helps most?",
+    "options": [
+      {
+        "text": "Waiting for perfect conditions",
+        "value": 0
+      },
+      {
+        "text": "Using what you have while seeking support and staying resourceful",
+        "value": 1
+      },
+      {
+        "text": "Assuming success is not possible",
+        "value": 0
+      },
+      {
+        "text": "Giving up early",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 49,
+    "coreArea": "Tenacity",
+    "prompt": "You are asked to keep practicing even after class ends. What do you do?",
+    "options": [
+      {
+        "text": "Stop once class is over",
+        "value": 0
+      },
+      {
+        "text": "Continue building skill outside class time",
+        "value": 1
+      },
+      {
+        "text": "Practice only if someone forces you",
+        "value": 0
+      },
+      {
+        "text": "Wait until the next emergency",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 50,
+    "coreArea": "Tenacity",
+    "prompt": "What best describes a student with strong tenacity in a tech program?",
+    "options": [
+      {
+        "text": "Someone who never struggles",
+        "value": 0
+      },
+      {
+        "text": "Someone who avoids feedback",
+        "value": 0
+      },
+      {
+        "text": "Someone who only works when they feel confident",
+        "value": 0
+      },
+      {
+        "text": "Someone who stays committed, adapts, and keeps improving through difficulty",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "order": 51,
+    "coreArea": "Teamwork",
+    "prompt": "You are assigned to a group project, and one team member is quiet during the first meeting. What do you do?",
+    "options": [
+      {
+        "text": "Ignore them and move on",
+        "value": 0
+      },
+      {
+        "text": "Invite them to share their thoughts",
+        "value": 1
+      },
+      {
+        "text": "Let the loudest person lead everything",
+        "value": 0
+      },
+      {
+        "text": "Assume they do not want to help",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 52,
+    "coreArea": "Teamwork",
+    "prompt": "Your teammate misses a deadline. What is the best first response?",
+    "options": [
+      {
+        "text": "Ask what happened and work on a solution together",
+        "value": 1
+      },
+      {
+        "text": "Remove them from the team immediately",
+        "value": 0
+      },
+      {
+        "text": "Complain to everyone else",
+        "value": 0
+      },
+      {
+        "text": "Do nothing",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 53,
+    "coreArea": "Teamwork",
+    "prompt": "A teammate suggests an idea that is different from yours. What should you do?",
+    "options": [
+      {
+        "text": "Reject it quickly",
+        "value": 0
+      },
+      {
+        "text": "Listen and compare both ideas fairly",
+        "value": 1
+      },
+      {
+        "text": "Ignore it",
+        "value": 0
+      },
+      {
+        "text": "Make fun of it",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 54,
+    "coreArea": "Teamwork",
+    "prompt": "You finish your part of a project early. What is the best next step?",
+    "options": [
+      {
+        "text": "Stop helping because your part is done",
+        "value": 0
+      },
+      {
+        "text": "Check whether teammates need support",
+        "value": 1
+      },
+      {
+        "text": "Leave the group chat",
+        "value": 0
+      },
+      {
+        "text": "Wait silently for the final result",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 55,
+    "coreArea": "Teamwork",
+    "prompt": "Two teammates disagree during a meeting. What is the best response?",
+    "options": [
+      {
+        "text": "Encourage respectful discussion and focus on the goal",
+        "value": 1
+      },
+      {
+        "text": "Take sides immediately",
+        "value": 0
+      },
+      {
+        "text": "Leave the meeting",
+        "value": 0
+      },
+      {
+        "text": "Add more tension to the argument",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 56,
+    "coreArea": "Teamwork",
+    "prompt": "A teammate gives you feedback on your work. What is the best response?",
+    "options": [
+      {
+        "text": "Get defensive",
+        "value": 0
+      },
+      {
+        "text": "Listen carefully and use what is helpful",
+        "value": 1
+      },
+      {
+        "text": "Ignore them",
+        "value": 0
+      },
+      {
+        "text": "Refuse to work with them again",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 57,
+    "coreArea": "Teamwork",
+    "prompt": "Your team is sharing tasks. What is the most responsible approach?",
+    "options": [
+      {
+        "text": "Take the easiest work only",
+        "value": 0
+      },
+      {
+        "text": "Agree on clear roles and deadlines together",
+        "value": 1
+      },
+      {
+        "text": "Avoid volunteering for anything",
+        "value": 0
+      },
+      {
+        "text": "Wait until someone forces you",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 58,
+    "coreArea": "Teamwork",
+    "prompt": "A classmate is struggling with a tool you understand. What should you do?",
+    "options": [
+      {
+        "text": "Keep the knowledge to yourself",
+        "value": 0
+      },
+      {
+        "text": "Offer to explain it or point them to resources",
+        "value": 1
+      },
+      {
+        "text": "Tell them to figure it out alone",
+        "value": 0
+      },
+      {
+        "text": "Use their confusion to look better",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 59,
+    "coreArea": "Teamwork",
+    "prompt": "Your group project succeeds. What is the best attitude?",
+    "options": [
+      {
+        "text": "Take all the credit",
+        "value": 0
+      },
+      {
+        "text": "Recognize the team’s shared effort",
+        "value": 1
+      },
+      {
+        "text": "Mention only your contribution",
+        "value": 0
+      },
+      {
+        "text": "Downplay everyone else’s work",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 60,
+    "coreArea": "Teamwork",
+    "prompt": "A teammate misunderstands the assignment. What should you do?",
+    "options": [
+      {
+        "text": "Laugh at them",
+        "value": 0
+      },
+      {
+        "text": "Clarify the task and help align the team",
+        "value": 1
+      },
+      {
+        "text": "Ignore the issue",
+        "value": 0
+      },
+      {
+        "text": "Let them continue making mistakes",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 61,
+    "coreArea": "Teamwork",
+    "prompt": "During pair programming, your partner makes repeated mistakes. What is the best response?",
+    "options": [
+      {
+        "text": "Take over completely without explanation",
+        "value": 0
+      },
+      {
+        "text": "Stay patient and solve the problem together",
+        "value": 1
+      },
+      {
+        "text": "Criticize them harshly",
+        "value": 0
+      },
+      {
+        "text": "Stop collaborating",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 62,
+    "coreArea": "Teamwork",
+    "prompt": "Your team uses a shared document, but someone edits your section. What should you do?",
+    "options": [
+      {
+        "text": "Start an argument immediately",
+        "value": 0
+      },
+      {
+        "text": "Ask why the change was made and discuss it calmly",
+        "value": 1
+      },
+      {
+        "text": "Delete their work back",
+        "value": 0
+      },
+      {
+        "text": "Quit contributing",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 63,
+    "coreArea": "Teamwork",
+    "prompt": "A teammate speaks over others in meetings. What is the healthiest team response?",
+    "options": [
+      {
+        "text": "Let it continue forever",
+        "value": 0
+      },
+      {
+        "text": "Encourage balanced participation respectfully",
+        "value": 1
+      },
+      {
+        "text": "Publicly embarrass them",
+        "value": 0
+      },
+      {
+        "text": "Stay silent even if it hurts the team",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 64,
+    "coreArea": "Teamwork",
+    "prompt": "Your group needs a decision quickly. What is the best way to move forward?",
+    "options": [
+      {
+        "text": "Let one person decide everything without discussion",
+        "value": 0
+      },
+      {
+        "text": "Review the options and agree on the strongest path",
+        "value": 1
+      },
+      {
+        "text": "Avoid deciding at all",
+        "value": 0
+      },
+      {
+        "text": "Choose randomly",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 65,
+    "coreArea": "Teamwork",
+    "prompt": "You disagree with a teammate’s coding approach. What is the best response?",
+    "options": [
+      {
+        "text": "Insult their skill",
+        "value": 0
+      },
+      {
+        "text": "Explain your reasoning and discuss tradeoffs",
+        "value": 1
+      },
+      {
+        "text": "Ignore the issue",
+        "value": 0
+      },
+      {
+        "text": "Secretly redo their work",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 66,
+    "coreArea": "Teamwork",
+    "prompt": "A teammate asks a basic question. What is the best response?",
+    "options": [
+      {
+        "text": "Say they should already know it",
+        "value": 0
+      },
+      {
+        "text": "Answer respectfully or direct them to the right help",
+        "value": 1
+      },
+      {
+        "text": "Make them feel embarrassed",
+        "value": 0
+      },
+      {
+        "text": "Refuse to respond",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 67,
+    "coreArea": "Teamwork",
+    "prompt": "Your team is behind schedule. What should you do?",
+    "options": [
+      {
+        "text": "Blame others only",
+        "value": 0
+      },
+      {
+        "text": "Help the team reprioritize and catch up",
+        "value": 1
+      },
+      {
+        "text": "Stop participating",
+        "value": 0
+      },
+      {
+        "text": "Pretend everything is fine",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 68,
+    "coreArea": "Teamwork",
+    "prompt": "Someone in your group has a good idea after you already chose another path. What should you do?",
+    "options": [
+      {
+        "text": "Refuse to consider it",
+        "value": 0
+      },
+      {
+        "text": "Evaluate whether it improves the project",
+        "value": 1
+      },
+      {
+        "text": "Dismiss it because the decision was already made",
+        "value": 0
+      },
+      {
+        "text": "Ignore them",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 69,
+    "coreArea": "Teamwork",
+    "prompt": "A teammate forgets to reply in the group chat. What is the best response?",
+    "options": [
+      {
+        "text": "Assume they do not care",
+        "value": 0
+      },
+      {
+        "text": "Follow up respectfully and confirm expectations",
+        "value": 1
+      },
+      {
+        "text": "Remove them from the project",
+        "value": 0
+      },
+      {
+        "text": "Gossip about them",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 70,
+    "coreArea": "Teamwork",
+    "prompt": "Your teammate receives praise from the instructor. What is the healthiest reaction?",
+    "options": [
+      {
+        "text": "Feel threatened and compete harder",
+        "value": 0
+      },
+      {
+        "text": "Celebrate their contribution to the team",
+        "value": 1
+      },
+      {
+        "text": "Minimize what they did",
+        "value": 0
+      },
+      {
+        "text": "Try to redirect attention to yourself",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 71,
+    "coreArea": "Teamwork",
+    "prompt": "You notice one person is doing too much of the group work. What should happen?",
+    "options": [
+      {
+        "text": "Let them continue since they are fast",
+        "value": 0
+      },
+      {
+        "text": "Rebalance responsibilities across the team",
+        "value": 1
+      },
+      {
+        "text": "Stay quiet and enjoy the benefit",
+        "value": 0
+      },
+      {
+        "text": "Give them even more work",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 72,
+    "coreArea": "Teamwork",
+    "prompt": "A teammate is frustrated and becoming negative. What is the best response?",
+    "options": [
+      {
+        "text": "Match their negativity",
+        "value": 0
+      },
+      {
+        "text": "Acknowledge the frustration and refocus on solutions",
+        "value": 1
+      },
+      {
+        "text": "Ignore the mood completely",
+        "value": 0
+      },
+      {
+        "text": "Make the situation worse",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 73,
+    "coreArea": "Teamwork",
+    "prompt": "You made a mistake that affected the team. What should you do?",
+    "options": [
+      {
+        "text": "Hide it",
+        "value": 0
+      },
+      {
+        "text": "Admit it quickly and help fix it",
+        "value": 1
+      },
+      {
+        "text": "Blame someone else",
+        "value": 0
+      },
+      {
+        "text": "Disappear from the conversation",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 74,
+    "coreArea": "Teamwork",
+    "prompt": "Your team has members with different skill levels. What is the best mindset?",
+    "options": [
+      {
+        "text": "Only the strongest people should contribute",
+        "value": 0
+      },
+      {
+        "text": "Everyone can contribute in different ways",
+        "value": 1
+      },
+      {
+        "text": "Beginners slow everything down and should stay quiet",
+        "value": 0
+      },
+      {
+        "text": "It is not your problem",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 75,
+    "coreArea": "Teamwork",
+    "prompt": "A meeting ends without clear next steps. What is the best action?",
+    "options": [
+      {
+        "text": "Hope everyone remembers",
+        "value": 0
+      },
+      {
+        "text": "Summarize tasks, owners, and deadlines",
+        "value": 1
+      },
+      {
+        "text": "Leave it unclear",
+        "value": 0
+      },
+      {
+        "text": "Wait for confusion later",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 76,
+    "coreArea": "Teamwork",
+    "prompt": "A teammate asks for help close to the deadline. What is the best response?",
+    "options": [
+      {
+        "text": "Refuse because it is too late",
+        "value": 0
+      },
+      {
+        "text": "Help where possible and focus on what matters most",
+        "value": 1
+      },
+      {
+        "text": "Shame them in front of the group",
+        "value": 0
+      },
+      {
+        "text": "Ignore the message",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 77,
+    "coreArea": "Teamwork",
+    "prompt": "A group member has a different communication style than you. What should you do?",
+    "options": [
+      {
+        "text": "Decide they are difficult",
+        "value": 0
+      },
+      {
+        "text": "Adapt respectfully and try to work effectively together",
+        "value": 1
+      },
+      {
+        "text": "Avoid them completely",
+        "value": 0
+      },
+      {
+        "text": "Mock the difference",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 78,
+    "coreArea": "Teamwork",
+    "prompt": "Your team is presenting a final project. What is the best teamwork behavior?",
+    "options": [
+      {
+        "text": "Speak over others to sound smartest",
+        "value": 0
+      },
+      {
+        "text": "Coordinate roles so everyone contributes clearly",
+        "value": 1
+      },
+      {
+        "text": "Let one person do everything",
+        "value": 0
+      },
+      {
+        "text": "Refuse to rehearse together",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 79,
+    "coreArea": "Teamwork",
+    "prompt": "A teammate gives a suggestion that improves your work. What should you do?",
+    "options": [
+      {
+        "text": "Act like it was your idea",
+        "value": 0
+      },
+      {
+        "text": "Thank them and apply it",
+        "value": 1
+      },
+      {
+        "text": "Ignore the suggestion out of pride",
+        "value": 0
+      },
+      {
+        "text": "Avoid working with them again",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 80,
+    "coreArea": "Teamwork",
+    "prompt": "The team is stuck on a problem. What is the best response?",
+    "options": [
+      {
+        "text": "Keep arguing without progress",
+        "value": 0
+      },
+      {
+        "text": "Pause, review options, and solve it together",
+        "value": 1
+      },
+      {
+        "text": "Blame the hardest-working teammate",
+        "value": 0
+      },
+      {
+        "text": "Give up immediately",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 81,
+    "coreArea": "Teamwork",
+    "prompt": "You strongly disagree with the team’s decision. What is the healthiest approach?",
+    "options": [
+      {
+        "text": "Sabotage the plan",
+        "value": 0
+      },
+      {
+        "text": "Share your concern respectfully, then support the final decision if needed",
+        "value": 1
+      },
+      {
+        "text": "Refuse to participate",
+        "value": 0
+      },
+      {
+        "text": "Complain after the meeting only",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 82,
+    "coreArea": "Teamwork",
+    "prompt": "A teammate is absent from one session because of a personal issue. What should the team do?",
+    "options": [
+      {
+        "text": "Judge them immediately",
+        "value": 0
+      },
+      {
+        "text": "Keep them informed and help them rejoin smoothly",
+        "value": 1
+      },
+      {
+        "text": "Exclude them from everything",
+        "value": 0
+      },
+      {
+        "text": "Punish them in the group chat",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 83,
+    "coreArea": "Teamwork",
+    "prompt": "Your project requires both design and coding input. What is the best team mindset?",
+    "options": [
+      {
+        "text": "One role matters more than the other",
+        "value": 0
+      },
+      {
+        "text": "Different skills strengthen the final product",
+        "value": 1
+      },
+      {
+        "text": "Only technical work deserves respect",
+        "value": 0
+      },
+      {
+        "text": "Design feedback is not important",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 84,
+    "coreArea": "Teamwork",
+    "prompt": "A teammate’s idea fails during testing. What is the best response?",
+    "options": [
+      {
+        "text": "Mock them",
+        "value": 0
+      },
+      {
+        "text": "Treat it as part of the learning process",
+        "value": 1
+      },
+      {
+        "text": "Hold the mistake against them forever",
+        "value": 0
+      },
+      {
+        "text": "Stop trusting anything they say",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 85,
+    "coreArea": "Teamwork",
+    "prompt": "You notice a misunderstanding between two group members. What should you do?",
+    "options": [
+      {
+        "text": "Spread the conflict further",
+        "value": 0
+      },
+      {
+        "text": "Help clarify the misunderstanding calmly",
+        "value": 1
+      },
+      {
+        "text": "Ignore it even if it harms the team",
+        "value": 0
+      },
+      {
+        "text": "Choose a side without listening",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 86,
+    "coreArea": "Teamwork",
+    "prompt": "During collaboration, what is the best way to build trust?",
+    "options": [
+      {
+        "text": "By avoiding responsibility",
+        "value": 0
+      },
+      {
+        "text": "By being reliable, honest, and respectful",
+        "value": 1
+      },
+      {
+        "text": "By criticizing others often",
+        "value": 0
+      },
+      {
+        "text": "By doing only visible work",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 87,
+    "coreArea": "Teamwork",
+    "prompt": "Your teammate asks for your honest opinion on their work. What should you do?",
+    "options": [
+      {
+        "text": "Give harsh criticism with no guidance",
+        "value": 0
+      },
+      {
+        "text": "Give respectful, useful feedback",
+        "value": 1
+      },
+      {
+        "text": "Say nothing helpful",
+        "value": 0
+      },
+      {
+        "text": "Lie just to avoid discomfort",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 88,
+    "coreArea": "Teamwork",
+    "prompt": "A project is successful because one teammate handled a crisis well. What should happen?",
+    "options": [
+      {
+        "text": "Ignore their effort",
+        "value": 0
+      },
+      {
+        "text": "Recognize and appreciate their contribution",
+        "value": 1
+      },
+      {
+        "text": "Act like anyone could have done it",
+        "value": 0
+      },
+      {
+        "text": "Shift attention away from them",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 89,
+    "coreArea": "Teamwork",
+    "prompt": "Your team has different ideas about quality standards. What is the best next step?",
+    "options": [
+      {
+        "text": "Let everyone do whatever they want",
+        "value": 0
+      },
+      {
+        "text": "Agree on shared expectations before continuing",
+        "value": 1
+      },
+      {
+        "text": "Assume quality will sort itself out",
+        "value": 0
+      },
+      {
+        "text": "Attack the weakest work immediately",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 90,
+    "coreArea": "Teamwork",
+    "prompt": "One teammate is very strong technically but dismissive of others. What matters most?",
+    "options": [
+      {
+        "text": "Skill matters more than respect",
+        "value": 0
+      },
+      {
+        "text": "Strong teams need both skill and respect",
+        "value": 1
+      },
+      {
+        "text": "Dismissive behavior is fine if results are good",
+        "value": 0
+      },
+      {
+        "text": "Ignore the issue completely",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 91,
+    "coreArea": "Teamwork",
+    "prompt": "You are asked to review a teammate’s code or design. What is the best approach?",
+    "options": [
+      {
+        "text": "Look for mistakes only",
+        "value": 0
+      },
+      {
+        "text": "Be constructive, clear, and solution-oriented",
+        "value": 1
+      },
+      {
+        "text": "Say nothing useful",
+        "value": 0
+      },
+      {
+        "text": "Use the review to prove you are smarter",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 92,
+    "coreArea": "Teamwork",
+    "prompt": "A teammate is nervous about speaking during a demo. What should the team do?",
+    "options": [
+      {
+        "text": "Tell them to deal with it alone",
+        "value": 0
+      },
+      {
+        "text": "Support them and practice together",
+        "value": 1
+      },
+      {
+        "text": "Remove them without discussion",
+        "value": 0
+      },
+      {
+        "text": "Make jokes about their nerves",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 93,
+    "coreArea": "Teamwork",
+    "prompt": "Your team has limited time left. What is the best collaboration move?",
+    "options": [
+      {
+        "text": "Work separately with no coordination",
+        "value": 0
+      },
+      {
+        "text": "Focus on essentials and communicate clearly",
+        "value": 1
+      },
+      {
+        "text": "Keep changing the plan with no agreement",
+        "value": 0
+      },
+      {
+        "text": "Waste time debating blame",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 94,
+    "coreArea": "Teamwork",
+    "prompt": "What is the best way to respond when someone on the team has a different background or viewpoint?",
+    "options": [
+      {
+        "text": "Dismiss it",
+        "value": 0
+      },
+      {
+        "text": "Respect it and consider what it adds",
+        "value": 1
+      },
+      {
+        "text": "Treat it as a problem",
+        "value": 0
+      },
+      {
+        "text": "Exclude them from decisions",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 95,
+    "coreArea": "Teamwork",
+    "prompt": "You notice that a teammate’s workload is unrealistic. What is the best response?",
+    "options": [
+      {
+        "text": "Say nothing",
+        "value": 0
+      },
+      {
+        "text": "Help the team redistribute tasks fairly",
+        "value": 1
+      },
+      {
+        "text": "Wait until they fail",
+        "value": 0
+      },
+      {
+        "text": "Give them more work",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 96,
+    "coreArea": "Teamwork",
+    "prompt": "A group chat becomes confusing and disorganized. What is the best response?",
+    "options": [
+      {
+        "text": "Add more random messages",
+        "value": 0
+      },
+      {
+        "text": "Organize the conversation around tasks and next steps",
+        "value": 1
+      },
+      {
+        "text": "Stop reading it",
+        "value": 0
+      },
+      {
+        "text": "Blame the quietest person",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 97,
+    "coreArea": "Teamwork",
+    "prompt": "A teammate asks for credit for work they did not do. What is the best response?",
+    "options": [
+      {
+        "text": "Let it happen to avoid conflict",
+        "value": 0
+      },
+      {
+        "text": "Address it honestly and fairly with the team",
+        "value": 1
+      },
+      {
+        "text": "Start a public fight immediately",
+        "value": 0
+      },
+      {
+        "text": "Ignore fairness completely",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 98,
+    "coreArea": "Teamwork",
+    "prompt": "What best shows strong teamwork in a tech program?",
+    "options": [
+      {
+        "text": "Always working alone",
+        "value": 0
+      },
+      {
+        "text": "Helping the team succeed while doing your part well",
+        "value": 1
+      },
+      {
+        "text": "Competing against teammates constantly",
+        "value": 0
+      },
+      {
+        "text": "Avoiding feedback and collaboration",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 99,
+    "coreArea": "Teamwork",
+    "prompt": "Your team is made up of people with different schedules. What is the best approach?",
+    "options": [
+      {
+        "text": "Expect everyone to adjust only to you",
+        "value": 0
+      },
+      {
+        "text": "Find a workable system for communication and deadlines",
+        "value": 1
+      },
+      {
+        "text": "Stop meeting at all",
+        "value": 0
+      },
+      {
+        "text": "Let deadlines stay unclear",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 100,
+    "coreArea": "Teamwork",
+    "prompt": "A great team member in a tech program is someone who:",
+    "options": [
+      {
+        "text": "Only cares about personal recognition",
+        "value": 0
+      },
+      {
+        "text": "Contributes, communicates, supports others, and stays accountable",
+        "value": 1
+      },
+      {
+        "text": "Avoids collaboration whenever possible",
+        "value": 0
+      },
+      {
+        "text": "Works hard only when being watched",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 101,
+    "coreArea": "Transformation",
+    "prompt": "You realize your current habits are not helping you learn effectively. What do you do?",
+    "options": [
+      {
+        "text": "Keep doing the same thing",
+        "value": 0
+      },
+      {
+        "text": "Blame the program",
+        "value": 0
+      },
+      {
+        "text": "Reflect and try a better approach",
+        "value": 1
+      },
+      {
+        "text": "Wait for someone else to fix it",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 102,
+    "coreArea": "Transformation",
+    "prompt": "A mentor tells you that your mindset needs to change if you want better results. What is the best response?",
+    "options": [
+      {
+        "text": "Listen carefully and consider what needs to change",
+        "value": 1
+      },
+      {
+        "text": "Ignore the comment",
+        "value": 0
+      },
+      {
+        "text": "Get offended immediately",
+        "value": 0
+      },
+      {
+        "text": "Stop asking for advice",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 103,
+    "coreArea": "Transformation",
+    "prompt": "You join a tech program with very little experience. What mindset shows transformation potential?",
+    "options": [
+      {
+        "text": "“If I’m not good immediately, I should quit”",
+        "value": 0
+      },
+      {
+        "text": "“I can improve through effort and consistency”",
+        "value": 1
+      },
+      {
+        "text": "“Only talented people belong here”",
+        "value": 0
+      },
+      {
+        "text": "“I should avoid hard things”",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 104,
+    "coreArea": "Transformation",
+    "prompt": "You look back and notice you handle problems better than you did six months ago. What does that show?",
+    "options": [
+      {
+        "text": "Luck",
+        "value": 0
+      },
+      {
+        "text": "Other people changed",
+        "value": 0
+      },
+      {
+        "text": "Growth and transformation",
+        "value": 1
+      },
+      {
+        "text": "Nothing important",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 105,
+    "coreArea": "Transformation",
+    "prompt": "You receive feedback that your communication style is limiting your teamwork. What should you do?",
+    "options": [
+      {
+        "text": "Defend yourself and change nothing",
+        "value": 0
+      },
+      {
+        "text": "Ask for clarity and work on improving",
+        "value": 1
+      },
+      {
+        "text": "Avoid group work",
+        "value": 0
+      },
+      {
+        "text": "Pretend the feedback never happened",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 106,
+    "coreArea": "Transformation",
+    "prompt": "A course requires you to think differently than you usually do. What is the strongest response?",
+    "options": [
+      {
+        "text": "Reject the new approach",
+        "value": 0
+      },
+      {
+        "text": "Stay open and try to learn from it",
+        "value": 1
+      },
+      {
+        "text": "Complain until it changes",
+        "value": 0
+      },
+      {
+        "text": "Do the minimum only",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 107,
+    "coreArea": "Transformation",
+    "prompt": "You used to be afraid of tech, but now you are curious and practicing. This is an example of:",
+    "options": [
+      {
+        "text": "Transformation",
+        "value": 1
+      },
+      {
+        "text": "Weakness",
+        "value": 0
+      },
+      {
+        "text": "Confusion",
+        "value": 0
+      },
+      {
+        "text": "Avoidance",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 108,
+    "coreArea": "Transformation",
+    "prompt": "You fail your first attempt at building something. What response shows transformation?",
+    "options": [
+      {
+        "text": "“This proves I cannot change”",
+        "value": 0
+      },
+      {
+        "text": "“I’ll never improve”",
+        "value": 0
+      },
+      {
+        "text": "“I can learn from this and try again”",
+        "value": 1
+      },
+      {
+        "text": "“I should stop now”",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 109,
+    "coreArea": "Transformation",
+    "prompt": "A class pushes you out of your comfort zone. What is the healthiest mindset?",
+    "options": [
+      {
+        "text": "Growth often happens outside comfort",
+        "value": 1
+      },
+      {
+        "text": "Comfort should always come first",
+        "value": 0
+      },
+      {
+        "text": "Hard things are a waste of time",
+        "value": 0
+      },
+      {
+        "text": "Discomfort means something is wrong",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 110,
+    "coreArea": "Transformation",
+    "prompt": "You notice a bad study habit that keeps hurting your progress. What should you do?",
+    "options": [
+      {
+        "text": "Keep repeating it",
+        "value": 0
+      },
+      {
+        "text": "Change the habit intentionally",
+        "value": 1
+      },
+      {
+        "text": "Ignore it",
+        "value": 0
+      },
+      {
+        "text": "Hide it",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 111,
+    "coreArea": "Transformation",
+    "prompt": "Someone points out that you interrupt others too often in group discussions. What response shows maturity?",
+    "options": [
+      {
+        "text": "Deny it immediately",
+        "value": 0
+      },
+      {
+        "text": "Get angry",
+        "value": 0
+      },
+      {
+        "text": "Notice it and work on listening better",
+        "value": 1
+      },
+      {
+        "text": "Stop speaking forever",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 112,
+    "coreArea": "Transformation",
+    "prompt": "You realize you learn best with structure, not random effort. What is the best next move?",
+    "options": [
+      {
+        "text": "Create a study routine",
+        "value": 1
+      },
+      {
+        "text": "Continue without a plan",
+        "value": 0
+      },
+      {
+        "text": "Wait to feel motivated",
+        "value": 0
+      },
+      {
+        "text": "Copy someone else’s schedule without thinking",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 113,
+    "coreArea": "Transformation",
+    "prompt": "Transformation in a student is best shown by:",
+    "options": [
+      {
+        "text": "Never changing",
+        "value": 0
+      },
+      {
+        "text": "Looking the same year after year",
+        "value": 0
+      },
+      {
+        "text": "Adapting, learning, and improving over time",
+        "value": 1
+      },
+      {
+        "text": "Avoiding feedback",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 114,
+    "coreArea": "Transformation",
+    "prompt": "You used to avoid asking questions, but now you speak up when confused. This suggests:",
+    "options": [
+      {
+        "text": "Weakness",
+        "value": 0
+      },
+      {
+        "text": "Growth in confidence and ownership",
+        "value": 1
+      },
+      {
+        "text": "Dependence",
+        "value": 0
+      },
+      {
+        "text": "Poor preparation",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 115,
+    "coreArea": "Transformation",
+    "prompt": "A mentor says your current attitude toward mistakes is holding you back. What is the best response?",
+    "options": [
+      {
+        "text": "Reflect on how you see mistakes and improve that mindset",
+        "value": 1
+      },
+      {
+        "text": "Stop listening to the mentor",
+        "value": 0
+      },
+      {
+        "text": "Decide the mentor is unfair",
+        "value": 0
+      },
+      {
+        "text": "Avoid future feedback",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 116,
+    "coreArea": "Transformation",
+    "prompt": "You notice a classmate improving quickly through practice. What transformation-focused response is best?",
+    "options": [
+      {
+        "text": "Compare yourself negatively",
+        "value": 0
+      },
+      {
+        "text": "Learn from their discipline and apply it to your own growth",
+        "value": 1
+      },
+      {
+        "text": "Copy their work",
+        "value": 0
+      },
+      {
+        "text": "Stop trying",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 117,
+    "coreArea": "Transformation",
+    "prompt": "Your old way of managing time is causing missed deadlines. What should transformation look like?",
+    "options": [
+      {
+        "text": "Accept lateness as normal",
+        "value": 0
+      },
+      {
+        "text": "Keep making excuses",
+        "value": 0
+      },
+      {
+        "text": "Build a better planning system",
+        "value": 1
+      },
+      {
+        "text": "Quit anything with deadlines",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 118,
+    "coreArea": "Transformation",
+    "prompt": "You are told to revise a project again. What response best shows transformation?",
+    "options": [
+      {
+        "text": "“Revision helps me become stronger”",
+        "value": 1
+      },
+      {
+        "text": "“Revision is punishment”",
+        "value": 0
+      },
+      {
+        "text": "“I should give up”",
+        "value": 0
+      },
+      {
+        "text": "“I’ll ignore the comments”",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 119,
+    "coreArea": "Transformation",
+    "prompt": "You once believed tech was “not for people like me.” Now you are taking action to learn. That change reflects:",
+    "options": [
+      {
+        "text": "Pressure only",
+        "value": 0
+      },
+      {
+        "text": "Transformation in identity and belief",
+        "value": 1
+      },
+      {
+        "text": "Confusion",
+        "value": 0
+      },
+      {
+        "text": "Random luck",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 120,
+    "coreArea": "Transformation",
+    "prompt": "A difficult lesson reveals a weakness in your problem-solving skills. What is the best response?",
+    "options": [
+      {
+        "text": "Hide the weakness",
+        "value": 0
+      },
+      {
+        "text": "Blame the lesson",
+        "value": 0
+      },
+      {
+        "text": "See it as an opportunity to grow",
+        "value": 1
+      },
+      {
+        "text": "Avoid similar work",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 121,
+    "coreArea": "Transformation",
+    "prompt": "You discover that you become defensive when corrected. What is the most transformational response?",
+    "options": [
+      {
+        "text": "Keep being defensive",
+        "value": 0
+      },
+      {
+        "text": "Become more aware and practice receiving feedback better",
+        "value": 1
+      },
+      {
+        "text": "Avoid people who correct you",
+        "value": 0
+      },
+      {
+        "text": "Say correction is disrespectful",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 122,
+    "coreArea": "Transformation",
+    "prompt": "Your life situation changes, and your study routine no longer works. What should you do?",
+    "options": [
+      {
+        "text": "Keep the old routine even if it fails",
+        "value": 0
+      },
+      {
+        "text": "Adapt your system to the new reality",
+        "value": 1
+      },
+      {
+        "text": "Stop studying",
+        "value": 0
+      },
+      {
+        "text": "Hope things fix themselves",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 123,
+    "coreArea": "Transformation",
+    "prompt": "What best shows personal transformation in a student?",
+    "options": [
+      {
+        "text": "Repeating the same poor choices",
+        "value": 0
+      },
+      {
+        "text": "Becoming more disciplined, reflective, and responsible",
+        "value": 1
+      },
+      {
+        "text": "Rejecting support",
+        "value": 0
+      },
+      {
+        "text": "Avoiding all challenges",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 124,
+    "coreArea": "Transformation",
+    "prompt": "A teacher says you have improved because you are more consistent than before. This is evidence of:",
+    "options": [
+      {
+        "text": "Transformation through habit change",
+        "value": 1
+      },
+      {
+        "text": "Pressure only",
+        "value": 0
+      },
+      {
+        "text": "Luck only",
+        "value": 0
+      },
+      {
+        "text": "No real progress",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 125,
+    "coreArea": "Transformation",
+    "prompt": "You used to avoid group work, but now you collaborate better. What likely changed?",
+    "options": [
+      {
+        "text": "Nothing",
+        "value": 0
+      },
+      {
+        "text": "Your willingness to grow socially and professionally",
+        "value": 1
+      },
+      {
+        "text": "The rules only",
+        "value": 0
+      },
+      {
+        "text": "The difficulty level only",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 126,
+    "coreArea": "Transformation",
+    "prompt": "You notice your self-talk is negative whenever something is hard. What is the best next step?",
+    "options": [
+      {
+        "text": "Accept the negativity as truth",
+        "value": 0
+      },
+      {
+        "text": "Replace it with more constructive thinking",
+        "value": 1
+      },
+      {
+        "text": "Stop trying hard things",
+        "value": 0
+      },
+      {
+        "text": "Ignore your mindset completely",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 127,
+    "coreArea": "Transformation",
+    "prompt": "A program expects you to develop new habits, not just gain knowledge. What does that mean?",
+    "options": [
+      {
+        "text": "Learning should change how you act",
+        "value": 1
+      },
+      {
+        "text": "Only grades matter",
+        "value": 0
+      },
+      {
+        "text": "Habits are unrelated to success",
+        "value": 0
+      },
+      {
+        "text": "Knowledge alone is enough",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 128,
+    "coreArea": "Transformation",
+    "prompt": "When transformation is happening, a student usually becomes more:",
+    "options": [
+      {
+        "text": "Resistant to change",
+        "value": 0
+      },
+      {
+        "text": "Passive",
+        "value": 0
+      },
+      {
+        "text": "Self-aware and intentional",
+        "value": 1
+      },
+      {
+        "text": "Defensive",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 129,
+    "coreArea": "Transformation",
+    "prompt": "You see that your old reactions to stress are hurting your performance. What is the strongest response?",
+    "options": [
+      {
+        "text": "Keep reacting the same way",
+        "value": 0
+      },
+      {
+        "text": "Learn healthier responses and practice them",
+        "value": 1
+      },
+      {
+        "text": "Stop caring about outcomes",
+        "value": 0
+      },
+      {
+        "text": "Avoid responsibility",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 130,
+    "coreArea": "Transformation",
+    "prompt": "A mentor challenges you to think bigger than your current limits. What is the best mindset?",
+    "options": [
+      {
+        "text": "“That is not for me”",
+        "value": 0
+      },
+      {
+        "text": "“I am willing to grow into more than I am today”",
+        "value": 1
+      },
+      {
+        "text": "“I should stay small to stay safe”",
+        "value": 0
+      },
+      {
+        "text": "“Change is not realistic”",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 131,
+    "coreArea": "Transformation",
+    "prompt": "Transformation requires which of the following most?",
+    "options": [
+      {
+        "text": "Perfect talent",
+        "value": 0
+      },
+      {
+        "text": "Willingness to change and apply lessons",
+        "value": 1
+      },
+      {
+        "text": "Avoiding discomfort",
+        "value": 0
+      },
+      {
+        "text": "Waiting for ideal conditions",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 132,
+    "coreArea": "Transformation",
+    "prompt": "You used to procrastinate, but now you plan ahead and meet deadlines. This is a sign of:",
+    "options": [
+      {
+        "text": "Temporary luck",
+        "value": 0
+      },
+      {
+        "text": "Real behavioral transformation",
+        "value": 1
+      },
+      {
+        "text": "Pressure only",
+        "value": 0
+      },
+      {
+        "text": "Image management",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 133,
+    "coreArea": "Transformation",
+    "prompt": "You receive proof that your first solution is not working. What should you do?",
+    "options": [
+      {
+        "text": "Keep it anyway",
+        "value": 0
+      },
+      {
+        "text": "Adjust and improve your approach",
+        "value": 1
+      },
+      {
+        "text": "Refuse to change",
+        "value": 0
+      },
+      {
+        "text": "Blame others",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 134,
+    "coreArea": "Transformation",
+    "prompt": "You want to become a different kind of learner than you were in the past. What is the best first step?",
+    "options": [
+      {
+        "text": "Pretend change already happened",
+        "value": 0
+      },
+      {
+        "text": "Identify one concrete behavior to improve",
+        "value": 1
+      },
+      {
+        "text": "Complain about the past",
+        "value": 0
+      },
+      {
+        "text": "Wait until next year",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 135,
+    "coreArea": "Transformation",
+    "prompt": "A student with strong transformation potential usually responds to challenge by:",
+    "options": [
+      {
+        "text": "Closing down",
+        "value": 0
+      },
+      {
+        "text": "Learning, adjusting, and trying again",
+        "value": 1
+      },
+      {
+        "text": "Avoiding responsibility",
+        "value": 0
+      },
+      {
+        "text": "Rejecting help",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 136,
+    "coreArea": "Transformation",
+    "prompt": "Your instructor says your biggest growth area is discipline. What response shows transformation?",
+    "options": [
+      {
+        "text": "Build habits that make discipline easier",
+        "value": 1
+      },
+      {
+        "text": "Take it personally and stop listening",
+        "value": 0
+      },
+      {
+        "text": "Decide discipline is not important",
+        "value": 0
+      },
+      {
+        "text": "Compare yourself to others only",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 137,
+    "coreArea": "Transformation",
+    "prompt": "What is the clearest sign that mindset transformation is happening?",
+    "options": [
+      {
+        "text": "More excuses",
+        "value": 0
+      },
+      {
+        "text": "More blame",
+        "value": 0
+      },
+      {
+        "text": "More ownership and learning from setbacks",
+        "value": 1
+      },
+      {
+        "text": "More fear of mistakes",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 138,
+    "coreArea": "Transformation",
+    "prompt": "You used to think feedback meant failure. Now you see it as guidance. That shift is:",
+    "options": [
+      {
+        "text": "Transformation",
+        "value": 1
+      },
+      {
+        "text": "Weakness",
+        "value": 0
+      },
+      {
+        "text": "Confusion",
+        "value": 0
+      },
+      {
+        "text": "Dependence",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 139,
+    "coreArea": "Transformation",
+    "prompt": "You realize you need to become more patient with yourself during learning. What should you do?",
+    "options": [
+      {
+        "text": "Keep being harsh and impatient",
+        "value": 0
+      },
+      {
+        "text": "Practice persistence with self-respect",
+        "value": 1
+      },
+      {
+        "text": "Avoid learning anything difficult",
+        "value": 0
+      },
+      {
+        "text": "Lower all expectations forever",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 140,
+    "coreArea": "Transformation",
+    "prompt": "A transformational student is most likely to say:",
+    "options": [
+      {
+        "text": "“This is just who I am, and I can’t change”",
+        "value": 0
+      },
+      {
+        "text": "“I can become better through practice, reflection, and action”",
+        "value": 1
+      },
+      {
+        "text": "“Growth is for other people”",
+        "value": 0
+      },
+      {
+        "text": "“Feedback is a threat”",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 141,
+    "coreArea": "Transformation",
+    "prompt": "You now manage frustration better than before in difficult assignments. This is a sign of:",
+    "options": [
+      {
+        "text": "No change",
+        "value": 0
+      },
+      {
+        "text": "Emotional growth",
+        "value": 1
+      },
+      {
+        "text": "Weakness",
+        "value": 0
+      },
+      {
+        "text": "Random mood",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 142,
+    "coreArea": "Transformation",
+    "prompt": "You are told that success in tech will require a new level of consistency from you. What is the best response?",
+    "options": [
+      {
+        "text": "Resist the idea",
+        "value": 0
+      },
+      {
+        "text": "Decide to build the consistency needed",
+        "value": 1
+      },
+      {
+        "text": "Hope talent will replace discipline",
+        "value": 0
+      },
+      {
+        "text": "Ignore the warning",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 143,
+    "coreArea": "Transformation",
+    "prompt": "Your first instinct is to quit when something feels unfamiliar. What transformation would help most?",
+    "options": [
+      {
+        "text": "Becoming more curious and persistent",
+        "value": 1
+      },
+      {
+        "text": "Becoming more avoidant",
+        "value": 0
+      },
+      {
+        "text": "Becoming more defensive",
+        "value": 0
+      },
+      {
+        "text": "Becoming more passive",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 144,
+    "coreArea": "Transformation",
+    "prompt": "What kind of student is most likely to experience transformation?",
+    "options": [
+      {
+        "text": "One who refuses all correction",
+        "value": 0
+      },
+      {
+        "text": "One who is open, reflective, and willing to act differently",
+        "value": 1
+      },
+      {
+        "text": "One who wants only easy success",
+        "value": 0
+      },
+      {
+        "text": "One who avoids accountability",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 145,
+    "coreArea": "Transformation",
+    "prompt": "You notice you are much more responsible now than you were last year. What likely caused this?",
+    "options": [
+      {
+        "text": "Intentional growth and changed habits",
+        "value": 1
+      },
+      {
+        "text": "Luck only",
+        "value": 0
+      },
+      {
+        "text": "Pressure only",
+        "value": 0
+      },
+      {
+        "text": "Nothing meaningful",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 146,
+    "coreArea": "Transformation",
+    "prompt": "When transformation is real, what usually changes?",
+    "options": [
+      {
+        "text": "Only appearance",
+        "value": 0
+      },
+      {
+        "text": "Thinking, behavior, and results over time",
+        "value": 1
+      },
+      {
+        "text": "Nothing measurable",
+        "value": 0
+      },
+      {
+        "text": "Excuses become stronger",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 147,
+    "coreArea": "Transformation",
+    "prompt": "A class challenges the way you see yourself. What is the best growth response?",
+    "options": [
+      {
+        "text": "Reject the challenge immediately",
+        "value": 0
+      },
+      {
+        "text": "Be open to becoming more capable than you thought",
+        "value": 1
+      },
+      {
+        "text": "Stay exactly the same",
+        "value": 0
+      },
+      {
+        "text": "Avoid self-reflection",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 148,
+    "coreArea": "Transformation",
+    "prompt": "A student says, “I’m not where I want to be yet, but I’m growing.” This shows:",
+    "options": [
+      {
+        "text": "Weak commitment",
+        "value": 0
+      },
+      {
+        "text": "Transformation mindset",
+        "value": 1
+      },
+      {
+        "text": "Low standards",
+        "value": 0
+      },
+      {
+        "text": "Confusion",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 149,
+    "coreArea": "Transformation",
+    "prompt": "Which action best shows that transformation is more than words?",
+    "options": [
+      {
+        "text": "Talking about change without action",
+        "value": 0
+      },
+      {
+        "text": "Taking consistent steps to become better",
+        "value": 1
+      },
+      {
+        "text": "Waiting for change to happen naturally",
+        "value": 0
+      },
+      {
+        "text": "Avoiding all measurement",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 150,
+    "coreArea": "Transformation",
+    "prompt": "What best defines transformation in a student interested in tech?",
+    "options": [
+      {
+        "text": "Never struggling",
+        "value": 0
+      },
+      {
+        "text": "Becoming more skilled, disciplined, self-aware, and adaptable over time",
+        "value": 1
+      },
+      {
+        "text": "Looking confident without changing behavior",
+        "value": 0
+      },
+      {
+        "text": "Avoiding all discomfort",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 151,
+    "coreArea": "Training",
+    "prompt": "You join a tech program and receive a weekly training schedule. What do you do first?",
+    "options": [
+      {
+        "text": "Review the schedule and plan your time",
+        "value": 1
+      },
+      {
+        "text": "Ignore it until the first deadline",
+        "value": 0
+      },
+      {
+        "text": "Wait for someone to remind you",
+        "value": 0
+      },
+      {
+        "text": "Focus only on the easy parts",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 152,
+    "coreArea": "Training",
+    "prompt": "An instructor explains a new concept, but you do not fully understand it. What is the best response?",
+    "options": [
+      {
+        "text": "Pretend you understand",
+        "value": 0
+      },
+      {
+        "text": "Ask for clarification and review your notes later",
+        "value": 1
+      },
+      {
+        "text": "Skip the topic",
+        "value": 0
+      },
+      {
+        "text": "Assume you will never get it",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 153,
+    "coreArea": "Training",
+    "prompt": "A training program asks you to complete practice exercises after class. What should you do?",
+    "options": [
+      {
+        "text": "Only do them if they are graded",
+        "value": 0
+      },
+      {
+        "text": "Ignore them because class time was enough",
+        "value": 0
+      },
+      {
+        "text": "Complete them because practice builds skill",
+        "value": 1
+      },
+      {
+        "text": "Wait until the end of the course",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 154,
+    "coreArea": "Training",
+    "prompt": "You are given step-by-step instructions for an assignment. What is the best approach?",
+    "options": [
+      {
+        "text": "Follow the instructions carefully before starting",
+        "value": 1
+      },
+      {
+        "text": "Start without reading everything",
+        "value": 0
+      },
+      {
+        "text": "Ask someone else to do it",
+        "value": 0
+      },
+      {
+        "text": "Guess your way through",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 155,
+    "coreArea": "Training",
+    "prompt": "A trainer corrects your work and shows a better method. What should you do?",
+    "options": [
+      {
+        "text": "Keep using your old method",
+        "value": 0
+      },
+      {
+        "text": "Get upset and stop listening",
+        "value": 0
+      },
+      {
+        "text": "Try the improved method and learn from it",
+        "value": 1
+      },
+      {
+        "text": "Argue that your way is better",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 156,
+    "coreArea": "Training",
+    "prompt": "You fall behind in a course by one lesson. What is the best next step?",
+    "options": [
+      {
+        "text": "Make a catch-up plan immediately",
+        "value": 1
+      },
+      {
+        "text": "Stop attending",
+        "value": 0
+      },
+      {
+        "text": "Hide the problem",
+        "value": 0
+      },
+      {
+        "text": "Wait and hope it fixes itself",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 157,
+    "coreArea": "Training",
+    "prompt": "A training session introduces a tool you have never seen before. What mindset is best?",
+    "options": [
+      {
+        "text": "“This is too much for me”",
+        "value": 0
+      },
+      {
+        "text": "“I can learn this with practice”",
+        "value": 1
+      },
+      {
+        "text": "“I will avoid this tool completely”",
+        "value": 0
+      },
+      {
+        "text": "“Someone else should do it”",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 158,
+    "coreArea": "Training",
+    "prompt": "Your instructor gives homework that takes more time than expected. What should you do?",
+    "options": [
+      {
+        "text": "Submit nothing",
+        "value": 0
+      },
+      {
+        "text": "Complain and quit",
+        "value": 0
+      },
+      {
+        "text": "Break it into smaller parts and keep working",
+        "value": 1
+      },
+      {
+        "text": "Copy another student’s work",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 159,
+    "coreArea": "Training",
+    "prompt": "What best shows that a student is trainable?",
+    "options": [
+      {
+        "text": "They only work when watched",
+        "value": 0
+      },
+      {
+        "text": "They apply what they are taught and improve over time",
+        "value": 1
+      },
+      {
+        "text": "They resist all correction",
+        "value": 0
+      },
+      {
+        "text": "They avoid practice",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 160,
+    "coreArea": "Training",
+    "prompt": "You receive a list of course expectations on day one. What should you do?",
+    "options": [
+      {
+        "text": "Read them later if problems happen",
+        "value": 0
+      },
+      {
+        "text": "Ignore them because rules change",
+        "value": 0
+      },
+      {
+        "text": "Ask a friend to summarize them",
+        "value": 0
+      },
+      {
+        "text": "Review them early so you know what is expected",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "order": 161,
+    "coreArea": "Training",
+    "prompt": "A trainer says repetition is necessary to master a skill. What is the healthiest response?",
+    "options": [
+      {
+        "text": "Practice repeatedly until the skill improves",
+        "value": 1
+      },
+      {
+        "text": "Avoid repetition because it feels boring",
+        "value": 0
+      },
+      {
+        "text": "Assume one attempt is enough",
+        "value": 0
+      },
+      {
+        "text": "Do the least possible",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 162,
+    "coreArea": "Training",
+    "prompt": "You miss part of a lesson because your internet drops. What should you do next?",
+    "options": [
+      {
+        "text": "Give up for the day",
+        "value": 0
+      },
+      {
+        "text": "Ask for materials and catch up as soon as possible",
+        "value": 1
+      },
+      {
+        "text": "Say nothing and stay behind",
+        "value": 0
+      },
+      {
+        "text": "Wait until the next class only",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 163,
+    "coreArea": "Training",
+    "prompt": "Your training includes group tasks. What is the best way to learn from them?",
+    "options": [
+      {
+        "text": "Let others do the work",
+        "value": 0
+      },
+      {
+        "text": "Stay quiet and avoid contributing",
+        "value": 0
+      },
+      {
+        "text": "Participate actively and learn from teammates",
+        "value": 1
+      },
+      {
+        "text": "Focus only on your own ideas",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 164,
+    "coreArea": "Training",
+    "prompt": "A mentor gives you a new method for solving a problem. What should you do?",
+    "options": [
+      {
+        "text": "Reject it because it is unfamiliar",
+        "value": 0
+      },
+      {
+        "text": "Test it and compare it to your current approach",
+        "value": 1
+      },
+      {
+        "text": "Ignore the mentor",
+        "value": 0
+      },
+      {
+        "text": "Assume your first method is always right",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 165,
+    "coreArea": "Training",
+    "prompt": "A program asks you to submit work every week. What behavior shows strong training readiness?",
+    "options": [
+      {
+        "text": "Submitting only when you feel confident",
+        "value": 0
+      },
+      {
+        "text": "Waiting until the end of the course",
+        "value": 0
+      },
+      {
+        "text": "Submitting consistently and learning from each round",
+        "value": 1
+      },
+      {
+        "text": "Turning in random work with no review",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 166,
+    "coreArea": "Training",
+    "prompt": "What should you do when course instructions are unclear?",
+    "options": [
+      {
+        "text": "Make assumptions and hope for the best",
+        "value": 0
+      },
+      {
+        "text": "Stop working completely",
+        "value": 0
+      },
+      {
+        "text": "Wait for others to guess first",
+        "value": 0
+      },
+      {
+        "text": "Ask questions before moving too far ahead",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "order": 167,
+    "coreArea": "Training",
+    "prompt": "You are asked to watch a tutorial before class. What is the best response?",
+    "options": [
+      {
+        "text": "Skip it unless someone checks",
+        "value": 0
+      },
+      {
+        "text": "Watch it so you can be prepared",
+        "value": 1
+      },
+      {
+        "text": "Ask for a shortcut instead",
+        "value": 0
+      },
+      {
+        "text": "Wait until the topic comes up later",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 168,
+    "coreArea": "Training",
+    "prompt": "During training, you realize your current study habits are weak. What should you do?",
+    "options": [
+      {
+        "text": "Keep the same habits",
+        "value": 0
+      },
+      {
+        "text": "Blame the course design",
+        "value": 0
+      },
+      {
+        "text": "Adjust your habits to match the program",
+        "value": 1
+      },
+      {
+        "text": "Reduce your effort",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 169,
+    "coreArea": "Training",
+    "prompt": "A trainer gives you a deadline that feels demanding. What is the best response?",
+    "options": [
+      {
+        "text": "Plan early and work toward it steadily",
+        "value": 1
+      },
+      {
+        "text": "Ignore it until the last minute",
+        "value": 0
+      },
+      {
+        "text": "Assume deadlines do not matter",
+        "value": 0
+      },
+      {
+        "text": "Drop the task immediately",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 170,
+    "coreArea": "Training",
+    "prompt": "You make the same mistake twice in training. What should you do?",
+    "options": [
+      {
+        "text": "Hide the mistake",
+        "value": 0
+      },
+      {
+        "text": "Review why it happened and change your process",
+        "value": 1
+      },
+      {
+        "text": "Get discouraged and stop trying",
+        "value": 0
+      },
+      {
+        "text": "Pretend it is not important",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 171,
+    "coreArea": "Training",
+    "prompt": "What is the best sign that training is working?",
+    "options": [
+      {
+        "text": "A student becomes more consistent and capable",
+        "value": 1
+      },
+      {
+        "text": "A student avoids all challenge",
+        "value": 0
+      },
+      {
+        "text": "A student resists feedback",
+        "value": 0
+      },
+      {
+        "text": "A student only memorizes without applying",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 172,
+    "coreArea": "Training",
+    "prompt": "You are assigned prework before classes begin. What should you do?",
+    "options": [
+      {
+        "text": "Ignore it because class has not started",
+        "value": 0
+      },
+      {
+        "text": "Wait until someone forces you",
+        "value": 0
+      },
+      {
+        "text": "Complete it on time to be ready for training",
+        "value": 1
+      },
+      {
+        "text": "Start it after the first class",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 173,
+    "coreArea": "Training",
+    "prompt": "A course requires weekly reflection on what you learned. Why is this useful?",
+    "options": [
+      {
+        "text": "It wastes time",
+        "value": 0
+      },
+      {
+        "text": "It helps you notice progress and gaps",
+        "value": 1
+      },
+      {
+        "text": "It is only for advanced students",
+        "value": 0
+      },
+      {
+        "text": "It replaces practice",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 174,
+    "coreArea": "Training",
+    "prompt": "You receive a checklist for a project. What is the best use of it?",
+    "options": [
+      {
+        "text": "Treat it as optional",
+        "value": 0
+      },
+      {
+        "text": "Use it to guide your work before submitting",
+        "value": 1
+      },
+      {
+        "text": "Read it after you submit",
+        "value": 0
+      },
+      {
+        "text": "Ignore it if you feel confident",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 175,
+    "coreArea": "Training",
+    "prompt": "A trainer notices improvement and pushes you to go further. What should you do?",
+    "options": [
+      {
+        "text": "Stay open and keep growing",
+        "value": 1
+      },
+      {
+        "text": "Stop because you have done enough",
+        "value": 0
+      },
+      {
+        "text": "Feel threatened by the challenge",
+        "value": 0
+      },
+      {
+        "text": "Avoid harder work",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 176,
+    "coreArea": "Training",
+    "prompt": "What should a student do after receiving technical feedback?",
+    "options": [
+      {
+        "text": "Take it personally and withdraw",
+        "value": 0
+      },
+      {
+        "text": "Delete everything immediately",
+        "value": 0
+      },
+      {
+        "text": "Apply the feedback and improve the next version",
+        "value": 1
+      },
+      {
+        "text": "Ignore it unless it affects grades",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 177,
+    "coreArea": "Training",
+    "prompt": "You are learning slowly compared to others. What is the strongest training mindset?",
+    "options": [
+      {
+        "text": "“I should quit because I’m behind”",
+        "value": 0
+      },
+      {
+        "text": "“Steady learning still matters”",
+        "value": 1
+      },
+      {
+        "text": "“I should stop asking questions”",
+        "value": 0
+      },
+      {
+        "text": "“Only fast learners belong here”",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 178,
+    "coreArea": "Training",
+    "prompt": "A training program includes quizzes and projects. Why are both useful?",
+    "options": [
+      {
+        "text": "Projects matter, but quizzes never do",
+        "value": 0
+      },
+      {
+        "text": "Quizzes replace real skill-building",
+        "value": 0
+      },
+      {
+        "text": "Together they check both understanding and application",
+        "value": 1
+      },
+      {
+        "text": "Only final exams matter",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 179,
+    "coreArea": "Training",
+    "prompt": "A lesson feels repetitive. What is the best way to view it?",
+    "options": [
+      {
+        "text": "As a chance to strengthen mastery",
+        "value": 1
+      },
+      {
+        "text": "As proof the course is weak",
+        "value": 0
+      },
+      {
+        "text": "As a reason to stop paying attention",
+        "value": 0
+      },
+      {
+        "text": "As something only beginners need",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 180,
+    "coreArea": "Training",
+    "prompt": "A student with strong training readiness usually:",
+    "options": [
+      {
+        "text": "Avoids structure",
+        "value": 0
+      },
+      {
+        "text": "Learns only when motivated",
+        "value": 0
+      },
+      {
+        "text": "Needs constant chasing",
+        "value": 0
+      },
+      {
+        "text": "Follows through on required learning tasks",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "order": 181,
+    "coreArea": "Training",
+    "prompt": "You are told to revise and resubmit your work. What is the best response?",
+    "options": [
+      {
+        "text": "Refuse because you already submitted",
+        "value": 0
+      },
+      {
+        "text": "Revise it carefully and learn from the process",
+        "value": 1
+      },
+      {
+        "text": "Complain without changing anything",
+        "value": 0
+      },
+      {
+        "text": "Turn in the same version again",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 182,
+    "coreArea": "Training",
+    "prompt": "What is the best reason to practice outside live class sessions?",
+    "options": [
+      {
+        "text": "Because class alone may not build mastery",
+        "value": 1
+      },
+      {
+        "text": "Because instructors should not teach everything",
+        "value": 0
+      },
+      {
+        "text": "Because practice is only for struggling students",
+        "value": 0
+      },
+      {
+        "text": "Because it replaces attendance",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 183,
+    "coreArea": "Training",
+    "prompt": "A trainer introduces a learning platform with assignments, notes, and deadlines. What should you do?",
+    "options": [
+      {
+        "text": "Avoid logging in unless asked",
+        "value": 0
+      },
+      {
+        "text": "Use it regularly to stay organized",
+        "value": 1
+      },
+      {
+        "text": "Rely only on memory",
+        "value": 0
+      },
+      {
+        "text": "Ignore the deadline tools",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 184,
+    "coreArea": "Training",
+    "prompt": "A student says, “I’ll learn when I feel inspired.” What is the strongest response?",
+    "options": [
+      {
+        "text": "That is enough for serious training",
+        "value": 0
+      },
+      {
+        "text": "Consistent effort matters more than waiting for inspiration",
+        "value": 1
+      },
+      {
+        "text": "Training should never require discipline",
+        "value": 0
+      },
+      {
+        "text": "Inspiration should replace planning",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 185,
+    "coreArea": "Training",
+    "prompt": "Your first project score is lower than expected. What response shows training readiness?",
+    "options": [
+      {
+        "text": "Use the result to improve your next attempt",
+        "value": 1
+      },
+      {
+        "text": "Stop trying because you failed once",
+        "value": 0
+      },
+      {
+        "text": "Decide the instructor is against you",
+        "value": 0
+      },
+      {
+        "text": "Ignore the score completely",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 186,
+    "coreArea": "Training",
+    "prompt": "What is the role of routines in training?",
+    "options": [
+      {
+        "text": "They limit learning",
+        "value": 0
+      },
+      {
+        "text": "They make consistent progress easier",
+        "value": 1
+      },
+      {
+        "text": "They are only for top students",
+        "value": 0
+      },
+      {
+        "text": "They are not necessary in tech",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 187,
+    "coreArea": "Training",
+    "prompt": "You have several training tasks due in one week. What should you do?",
+    "options": [
+      {
+        "text": "Start with the easiest and ignore the rest",
+        "value": 0
+      },
+      {
+        "text": "Wait until the final day",
+        "value": 0
+      },
+      {
+        "text": "Organize the work and prioritize it",
+        "value": 1
+      },
+      {
+        "text": "Submit incomplete work without checking",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 188,
+    "coreArea": "Training",
+    "prompt": "A mentor recommends an extra practice resource. What is the best response?",
+    "options": [
+      {
+        "text": "Use it if it helps strengthen your skills",
+        "value": 1
+      },
+      {
+        "text": "Ignore it because it is optional",
+        "value": 0
+      },
+      {
+        "text": "Assume optional means unimportant",
+        "value": 0
+      },
+      {
+        "text": "Wait until you are failing",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 189,
+    "coreArea": "Training",
+    "prompt": "Why is attendance important in a structured tech program?",
+    "options": [
+      {
+        "text": "It helps build continuity and learning momentum",
+        "value": 1
+      },
+      {
+        "text": "It only matters for beginners",
+        "value": 0
+      },
+      {
+        "text": "It is less important than guessing on assignments",
+        "value": 0
+      },
+      {
+        "text": "It can always be replaced by luck",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 190,
+    "coreArea": "Training",
+    "prompt": "A lesson includes both theory and hands-on work. Why is this valuable?",
+    "options": [
+      {
+        "text": "Theory alone is enough",
+        "value": 0
+      },
+      {
+        "text": "Hands-on work alone is enough",
+        "value": 0
+      },
+      {
+        "text": "Together they help students understand and apply",
+        "value": 1
+      },
+      {
+        "text": "One of them is always unnecessary",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 191,
+    "coreArea": "Training",
+    "prompt": "What should you do if your training environment at home is distracting?",
+    "options": [
+      {
+        "text": "Give up studying there",
+        "value": 0
+      },
+      {
+        "text": "Ignore the distraction and hope for the best",
+        "value": 0
+      },
+      {
+        "text": "Look for ways to improve focus and reduce interruptions",
+        "value": 1
+      },
+      {
+        "text": "Blame the course",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 192,
+    "coreArea": "Training",
+    "prompt": "A trainer tells you your progress is strong because you are consistent. What does that mean?",
+    "options": [
+      {
+        "text": "Consistency is a key part of successful training",
+        "value": 1
+      },
+      {
+        "text": "Talent is the only real reason",
+        "value": 0
+      },
+      {
+        "text": "Feedback does not matter",
+        "value": 0
+      },
+      {
+        "text": "Speed matters more than consistency",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 193,
+    "coreArea": "Training",
+    "prompt": "You are given a rubric for an assignment. What should you do?",
+    "options": [
+      {
+        "text": "Use it to check your work before submission",
+        "value": 1
+      },
+      {
+        "text": "Read it after grading only",
+        "value": 0
+      },
+      {
+        "text": "Ignore it and trust your instincts",
+        "value": 0
+      },
+      {
+        "text": "Let someone else interpret it for you",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 194,
+    "coreArea": "Training",
+    "prompt": "A course expects students to manage time responsibly. What behavior shows that?",
+    "options": [
+      {
+        "text": "Missing tasks often",
+        "value": 0
+      },
+      {
+        "text": "Waiting for reminders every time",
+        "value": 0
+      },
+      {
+        "text": "Planning ahead and meeting commitments",
+        "value": 1
+      },
+      {
+        "text": "Finishing only favorite tasks",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 195,
+    "coreArea": "Training",
+    "prompt": "What is the strongest reaction when a training method is different from what you expected?",
+    "options": [
+      {
+        "text": "Reject it immediately",
+        "value": 0
+      },
+      {
+        "text": "Test it and see whether it helps you improve",
+        "value": 1
+      },
+      {
+        "text": "Assume it is wrong",
+        "value": 0
+      },
+      {
+        "text": "Do the opposite on purpose",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 196,
+    "coreArea": "Training",
+    "prompt": "A student improves because they kept applying lessons from class. This shows:",
+    "options": [
+      {
+        "text": "Trainability",
+        "value": 1
+      },
+      {
+        "text": "Luck only",
+        "value": 0
+      },
+      {
+        "text": "Dependence on others",
+        "value": 0
+      },
+      {
+        "text": "Low standards",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 197,
+    "coreArea": "Training",
+    "prompt": "What makes a training program effective for a student?",
+    "options": [
+      {
+        "text": "The student’s willingness to engage and practice",
+        "value": 1
+      },
+      {
+        "text": "The student avoiding all discomfort",
+        "value": 0
+      },
+      {
+        "text": "The student doing only ungraded work",
+        "value": 0
+      },
+      {
+        "text": "The student resisting structure",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 198,
+    "coreArea": "Training",
+    "prompt": "A trainer asks you to document what you tried before asking for help. Why is that useful?",
+    "options": [
+      {
+        "text": "It wastes time",
+        "value": 0
+      },
+      {
+        "text": "It builds problem-solving and ownership",
+        "value": 1
+      },
+      {
+        "text": "It replaces support",
+        "value": 0
+      },
+      {
+        "text": "It is only for advanced learners",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 199,
+    "coreArea": "Training",
+    "prompt": "You are preparing for a demanding tech program. What is the best habit to build now?",
+    "options": [
+      {
+        "text": "Waiting until pressure forces action",
+        "value": 0
+      },
+      {
+        "text": "Asking others to carry you",
+        "value": 0
+      },
+      {
+        "text": "Avoiding difficult practice",
+        "value": 0
+      },
+      {
+        "text": "Consistent learning and time management",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "order": 200,
+    "coreArea": "Training",
+    "prompt": "What best defines strong training readiness in a tech student?",
+    "options": [
+      {
+        "text": "Being naturally gifted and needing no structure",
+        "value": 0
+      },
+      {
+        "text": "Showing discipline, openness, practice, and follow-through",
+        "value": 1
+      },
+      {
+        "text": "Learning only from videos and nothing else",
+        "value": 0
+      },
+      {
+        "text": "Avoiding accountability",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 201,
+    "coreArea": "Talent",
+    "prompt": "You are learning a new software tool and do not understand the first step. What is the strongest response?",
+    "options": [
+      {
+        "text": "Quit immediately",
+        "value": 0
+      },
+      {
+        "text": "Explore the tool, read instructions, and test small actions",
+        "value": 1
+      },
+      {
+        "text": "Wait for someone else to do it",
+        "value": 0
+      },
+      {
+        "text": "Skip the task",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 202,
+    "coreArea": "Talent",
+    "prompt": "Which number comes next in this pattern? 2, 4, 8, 16, __",
+    "options": [
+      {
+        "text": "18",
+        "value": 0
+      },
+      {
+        "text": "20",
+        "value": 0
+      },
+      {
+        "text": "32",
+        "value": 1
+      },
+      {
+        "text": "24",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 203,
+    "coreArea": "Talent",
+    "prompt": "A webpage button is supposed to submit a form, but nothing happens when clicked. What should you check first?",
+    "options": [
+      {
+        "text": "Whether the button is connected to the correct action",
+        "value": 1
+      },
+      {
+        "text": "The color of the page background",
+        "value": 0
+      },
+      {
+        "text": "The user’s favorite browser",
+        "value": 0
+      },
+      {
+        "text": "The font style",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 204,
+    "coreArea": "Talent",
+    "prompt": "Which student is showing strong tech talent potential?",
+    "options": [
+      {
+        "text": "The one who avoids all hard tasks",
+        "value": 0
+      },
+      {
+        "text": "The one who quickly gives up when confused",
+        "value": 0
+      },
+      {
+        "text": "The one who asks good questions and tests solutions",
+        "value": 1
+      },
+      {
+        "text": "The one who only memorizes without understanding",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 205,
+    "coreArea": "Talent",
+    "prompt": "You need to solve a big problem. What is usually the best first step?",
+    "options": [
+      {
+        "text": "Break it into smaller parts",
+        "value": 1
+      },
+      {
+        "text": "Ignore the hardest part",
+        "value": 0
+      },
+      {
+        "text": "Wait for motivation",
+        "value": 0
+      },
+      {
+        "text": "Try random solutions only",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 206,
+    "coreArea": "Talent",
+    "prompt": "Which word does not belong? Array, Loop, Variable, Banana",
+    "options": [
+      {
+        "text": "Array",
+        "value": 0
+      },
+      {
+        "text": "Loop",
+        "value": 0
+      },
+      {
+        "text": "Variable",
+        "value": 0
+      },
+      {
+        "text": "Banana",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "order": 207,
+    "coreArea": "Talent",
+    "prompt": "A student sees an error message while coding. What best shows aptitude?",
+    "options": [
+      {
+        "text": "Panicking",
+        "value": 0
+      },
+      {
+        "text": "Reading the error and tracing the likely cause",
+        "value": 1
+      },
+      {
+        "text": "Closing the laptop",
+        "value": 0
+      },
+      {
+        "text": "Blaming the instructor immediately",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 208,
+    "coreArea": "Talent",
+    "prompt": "Which comes next? A, C, E, G, __",
+    "options": [
+      {
+        "text": "H",
+        "value": 0
+      },
+      {
+        "text": "I",
+        "value": 1
+      },
+      {
+        "text": "J",
+        "value": 0
+      },
+      {
+        "text": "K",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 209,
+    "coreArea": "Talent",
+    "prompt": "A good problem-solver usually:",
+    "options": [
+      {
+        "text": "Tries to understand the root cause",
+        "value": 1
+      },
+      {
+        "text": "Guesses without thinking",
+        "value": 0
+      },
+      {
+        "text": "Avoids all new systems",
+        "value": 0
+      },
+      {
+        "text": "Ignores details",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 210,
+    "coreArea": "Talent",
+    "prompt": "If a process has three steps and step two fails, what is the smartest move?",
+    "options": [
+      {
+        "text": "Restart life from the beginning",
+        "value": 0
+      },
+      {
+        "text": "Pretend the failure is not there",
+        "value": 0
+      },
+      {
+        "text": "Examine what happened in step two",
+        "value": 1
+      },
+      {
+        "text": "Delete the whole project immediately",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 211,
+    "coreArea": "Talent",
+    "prompt": "Which student is most likely to succeed in tech training?",
+    "options": [
+      {
+        "text": "One who refuses feedback",
+        "value": 0
+      },
+      {
+        "text": "One who learns from mistakes and improves",
+        "value": 1
+      },
+      {
+        "text": "One who copies without understanding",
+        "value": 0
+      },
+      {
+        "text": "One who avoids practice",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 212,
+    "coreArea": "Talent",
+    "prompt": "Which number should replace the question mark? 5, 10, 15, 20, ?",
+    "options": [
+      {
+        "text": "22",
+        "value": 0
+      },
+      {
+        "text": "24",
+        "value": 0
+      },
+      {
+        "text": "25",
+        "value": 1
+      },
+      {
+        "text": "30",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 213,
+    "coreArea": "Talent",
+    "prompt": "A project has many moving parts. What skill is most useful?",
+    "options": [
+      {
+        "text": "Organization",
+        "value": 1
+      },
+      {
+        "text": "Guessing",
+        "value": 0
+      },
+      {
+        "text": "Avoidance",
+        "value": 0
+      },
+      {
+        "text": "Delay",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 214,
+    "coreArea": "Talent",
+    "prompt": "A student notices the same bug happens after one exact action every time. What does that suggest?",
+    "options": [
+      {
+        "text": "The bug is random only",
+        "value": 0
+      },
+      {
+        "text": "There may be a repeatable cause",
+        "value": 1
+      },
+      {
+        "text": "Testing is useless",
+        "value": 0
+      },
+      {
+        "text": "The computer is angry",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 215,
+    "coreArea": "Talent",
+    "prompt": "Which is the best example of logical thinking?",
+    "options": [
+      {
+        "text": "Jumping to conclusions with no evidence",
+        "value": 0
+      },
+      {
+        "text": "Following clues step by step",
+        "value": 1
+      },
+      {
+        "text": "Avoiding analysis",
+        "value": 0
+      },
+      {
+        "text": "Changing answers randomly",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 216,
+    "coreArea": "Talent",
+    "prompt": "If 3 developers each fix 2 bugs, how many bugs are fixed total?",
+    "options": [
+      {
+        "text": "5",
+        "value": 0
+      },
+      {
+        "text": "6",
+        "value": 1
+      },
+      {
+        "text": "8",
+        "value": 0
+      },
+      {
+        "text": "9",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 217,
+    "coreArea": "Talent",
+    "prompt": "When learning tech, curiosity usually looks like:",
+    "options": [
+      {
+        "text": "Asking how and why something works",
+        "value": 1
+      },
+      {
+        "text": "Avoiding all questions",
+        "value": 0
+      },
+      {
+        "text": "Only caring about grades",
+        "value": 0
+      },
+      {
+        "text": "Quitting when confused",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 218,
+    "coreArea": "Talent",
+    "prompt": "You are given too much information at once. What is the best move?",
+    "options": [
+      {
+        "text": "Organize it into categories",
+        "value": 1
+      },
+      {
+        "text": "Read nothing",
+        "value": 0
+      },
+      {
+        "text": "Randomly choose one part",
+        "value": 0
+      },
+      {
+        "text": "Give up",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 219,
+    "coreArea": "Talent",
+    "prompt": "Which pattern comes next? 1, 4, 9, 16, __",
+    "options": [
+      {
+        "text": "20",
+        "value": 0
+      },
+      {
+        "text": "24",
+        "value": 0
+      },
+      {
+        "text": "25",
+        "value": 1
+      },
+      {
+        "text": "36",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 220,
+    "coreArea": "Talent",
+    "prompt": "A student is debugging code. Which habit is strongest?",
+    "options": [
+      {
+        "text": "Changing many things at once with no notes",
+        "value": 0
+      },
+      {
+        "text": "Testing one change at a time",
+        "value": 1
+      },
+      {
+        "text": "Ignoring results",
+        "value": 0
+      },
+      {
+        "text": "Copying random code from somewhere",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 221,
+    "coreArea": "Talent",
+    "prompt": "Which person shows the strongest natural aptitude for systems thinking?",
+    "options": [
+      {
+        "text": "Someone who can see how parts connect",
+        "value": 1
+      },
+      {
+        "text": "Someone who ignores structure",
+        "value": 0
+      },
+      {
+        "text": "Someone who avoids complexity completely",
+        "value": 0
+      },
+      {
+        "text": "Someone who only memorizes words",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 222,
+    "coreArea": "Talent",
+    "prompt": "A website looks perfect on desktop but broken on mobile. What does this suggest?",
+    "options": [
+      {
+        "text": "Responsiveness needs testing",
+        "value": 1
+      },
+      {
+        "text": "The laptop is bad",
+        "value": 0
+      },
+      {
+        "text": "The logo is wrong",
+        "value": 0
+      },
+      {
+        "text": "The content should be deleted",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 223,
+    "coreArea": "Talent",
+    "prompt": "Which number comes next? 100, 90, 80, 70, __",
+    "options": [
+      {
+        "text": "50",
+        "value": 0
+      },
+      {
+        "text": "55",
+        "value": 0
+      },
+      {
+        "text": "60",
+        "value": 1
+      },
+      {
+        "text": "65",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 224,
+    "coreArea": "Talent",
+    "prompt": "A student learns a tool quickly because they experiment and observe results. This shows:",
+    "options": [
+      {
+        "text": "Learning agility",
+        "value": 1
+      },
+      {
+        "text": "Laziness",
+        "value": 0
+      },
+      {
+        "text": "Avoidance",
+        "value": 0
+      },
+      {
+        "text": "Disinterest",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 225,
+    "coreArea": "Talent",
+    "prompt": "What is the best sign of strong attention to detail?",
+    "options": [
+      {
+        "text": "Catching small inconsistencies before submission",
+        "value": 1
+      },
+      {
+        "text": "Skipping final review",
+        "value": 0
+      },
+      {
+        "text": "Ignoring spelling and labels",
+        "value": 0
+      },
+      {
+        "text": "Rushing through every task",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 226,
+    "coreArea": "Talent",
+    "prompt": "If a password must include 1 uppercase letter, 1 number, and 1 symbol, which is valid?",
+    "options": [
+      {
+        "text": "password",
+        "value": 0
+      },
+      {
+        "text": "Password",
+        "value": 0
+      },
+      {
+        "text": "Password1",
+        "value": 0
+      },
+      {
+        "text": "Password1!",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "order": 227,
+    "coreArea": "Talent",
+    "prompt": "A student gets stuck but keeps testing reasonable ideas. This shows:",
+    "options": [
+      {
+        "text": "Poor potential",
+        "value": 0
+      },
+      {
+        "text": "Persistence and problem-solving talent",
+        "value": 1
+      },
+      {
+        "text": "Weakness only",
+        "value": 0
+      },
+      {
+        "text": "Lack of interest",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 228,
+    "coreArea": "Talent",
+    "prompt": "Which word pair is most similar? Code : Program",
+    "options": [
+      {
+        "text": "Car : Drive",
+        "value": 0
+      },
+      {
+        "text": "Design : Blueprint",
+        "value": 1
+      },
+      {
+        "text": "Error : Fix",
+        "value": 0
+      },
+      {
+        "text": "Music : Loud",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 229,
+    "coreArea": "Talent",
+    "prompt": "What is usually more important in tech potential than already knowing everything?",
+    "options": [
+      {
+        "text": "Willingness to learn quickly",
+        "value": 1
+      },
+      {
+        "text": "Avoiding all discomfort",
+        "value": 0
+      },
+      {
+        "text": "Looking confident only",
+        "value": 0
+      },
+      {
+        "text": "Never asking questions",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 230,
+    "coreArea": "Talent",
+    "prompt": "A task says: Step 1: Open file Step 2: Edit file Step 3: Save file If you skip step 3, what is most likely?",
+    "options": [
+      {
+        "text": "The file may not keep the changes",
+        "value": 1
+      },
+      {
+        "text": "The computer becomes faster",
+        "value": 0
+      },
+      {
+        "text": "The internet improves",
+        "value": 0
+      },
+      {
+        "text": "The screen gets brighter",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 231,
+    "coreArea": "Talent",
+    "prompt": "Which student shows the strongest analytical mindset?",
+    "options": [
+      {
+        "text": "One who separates facts from assumptions",
+        "value": 1
+      },
+      {
+        "text": "One who guesses first and checks never",
+        "value": 0
+      },
+      {
+        "text": "One who ignores patterns",
+        "value": 0
+      },
+      {
+        "text": "One who avoids evidence",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 232,
+    "coreArea": "Talent",
+    "prompt": "Which comes next in the sequence? 3, 6, 12, 24, __",
+    "options": [
+      {
+        "text": "30",
+        "value": 0
+      },
+      {
+        "text": "36",
+        "value": 0
+      },
+      {
+        "text": "48",
+        "value": 1
+      },
+      {
+        "text": "52",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 233,
+    "coreArea": "Talent",
+    "prompt": "When solving a technical issue, what helps most?",
+    "options": [
+      {
+        "text": "Defining the problem clearly",
+        "value": 1
+      },
+      {
+        "text": "Complaining about the issue only",
+        "value": 0
+      },
+      {
+        "text": "Ignoring the error",
+        "value": 0
+      },
+      {
+        "text": "Changing goals completely",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 234,
+    "coreArea": "Talent",
+    "prompt": "A student spots that two files have nearly the same name but one contains the latest version. What does that show?",
+    "options": [
+      {
+        "text": "Strong attention to detail",
+        "value": 1
+      },
+      {
+        "text": "Weak organization",
+        "value": 0
+      },
+      {
+        "text": "No useful skill",
+        "value": 0
+      },
+      {
+        "text": "Random luck only",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 235,
+    "coreArea": "Talent",
+    "prompt": "If a platform asks users to log in before accessing a dashboard, what is the dashboard dependent on?",
+    "options": [
+      {
+        "text": "Color theme",
+        "value": 0
+      },
+      {
+        "text": "Successful authentication",
+        "value": 1
+      },
+      {
+        "text": "Background music",
+        "value": 0
+      },
+      {
+        "text": "Page title length",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 236,
+    "coreArea": "Talent",
+    "prompt": "Which number replaces the question mark? 7, 14, 21, ?, 35",
+    "options": [
+      {
+        "text": "24",
+        "value": 0
+      },
+      {
+        "text": "27",
+        "value": 0
+      },
+      {
+        "text": "28",
+        "value": 1
+      },
+      {
+        "text": "30",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 237,
+    "coreArea": "Talent",
+    "prompt": "A talented beginner in tech often:",
+    "options": [
+      {
+        "text": "Learns by doing and reflecting",
+        "value": 1
+      },
+      {
+        "text": "Avoids all mistakes",
+        "value": 0
+      },
+      {
+        "text": "Refuses to revise",
+        "value": 0
+      },
+      {
+        "text": "Waits for perfect conditions",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 238,
+    "coreArea": "Talent",
+    "prompt": "A bug happens only when a user leaves a required field empty. What does that suggest?",
+    "options": [
+      {
+        "text": "The app needs proper validation",
+        "value": 1
+      },
+      {
+        "text": "The laptop battery is low",
+        "value": 0
+      },
+      {
+        "text": "The internet is too fast",
+        "value": 0
+      },
+      {
+        "text": "The color palette is wrong",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 239,
+    "coreArea": "Talent",
+    "prompt": "Which of these is an example of abstraction?",
+    "options": [
+      {
+        "text": "Focusing on the essential parts of a problem",
+        "value": 1
+      },
+      {
+        "text": "Memorizing every tiny detail without purpose",
+        "value": 0
+      },
+      {
+        "text": "Avoiding structure",
+        "value": 0
+      },
+      {
+        "text": "Ignoring the main idea",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 240,
+    "coreArea": "Talent",
+    "prompt": "If 4 teams each have 5 students, how many students are there total?",
+    "options": [
+      {
+        "text": "9",
+        "value": 0
+      },
+      {
+        "text": "15",
+        "value": 0
+      },
+      {
+        "text": "20",
+        "value": 1
+      },
+      {
+        "text": "25",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 241,
+    "coreArea": "Talent",
+    "prompt": "A student improves very fast after feedback. This usually shows:",
+    "options": [
+      {
+        "text": "Strong adaptability",
+        "value": 1
+      },
+      {
+        "text": "Low potential",
+        "value": 0
+      },
+      {
+        "text": "Poor learning ability",
+        "value": 0
+      },
+      {
+        "text": "Weak focus",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 242,
+    "coreArea": "Talent",
+    "prompt": "Which comes next? Red, Blue, Red, Blue, __",
+    "options": [
+      {
+        "text": "Green",
+        "value": 0
+      },
+      {
+        "text": "Yellow",
+        "value": 0
+      },
+      {
+        "text": "Red",
+        "value": 1
+      },
+      {
+        "text": "Black",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 243,
+    "coreArea": "Talent",
+    "prompt": "A project is failing because team members do not know who owns each task. What is likely missing?",
+    "options": [
+      {
+        "text": "Clear roles and responsibilities",
+        "value": 1
+      },
+      {
+        "text": "More confusion",
+        "value": 0
+      },
+      {
+        "text": "Less communication",
+        "value": 0
+      },
+      {
+        "text": "Fewer deadlines",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 244,
+    "coreArea": "Talent",
+    "prompt": "A student keeps a list of what they tried while debugging. Why is that smart?",
+    "options": [
+      {
+        "text": "It helps avoid repeating the same failed steps",
+        "value": 1
+      },
+      {
+        "text": "It makes the bug stronger",
+        "value": 0
+      },
+      {
+        "text": "It removes the need to think",
+        "value": 0
+      },
+      {
+        "text": "It wastes time",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 245,
+    "coreArea": "Talent",
+    "prompt": "Which person best shows “talent” for tech growth?",
+    "options": [
+      {
+        "text": "One who learns patterns, adapts, and improves",
+        "value": 1
+      },
+      {
+        "text": "One who resists all instruction",
+        "value": 0
+      },
+      {
+        "text": "One who only works when praised",
+        "value": 0
+      },
+      {
+        "text": "One who avoids all difficulty",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 246,
+    "coreArea": "Talent",
+    "prompt": "What is the next number? 11, 13, 15, 17, __",
+    "options": [
+      {
+        "text": "18",
+        "value": 0
+      },
+      {
+        "text": "19",
+        "value": 1
+      },
+      {
+        "text": "20",
+        "value": 0
+      },
+      {
+        "text": "21",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 247,
+    "coreArea": "Talent",
+    "prompt": "A student sees that every strong project starts with understanding the user need. What does that show?",
+    "options": [
+      {
+        "text": "Product thinking",
+        "value": 1
+      },
+      {
+        "text": "Guessing only",
+        "value": 0
+      },
+      {
+        "text": "Lack of curiosity",
+        "value": 0
+      },
+      {
+        "text": "Avoidance of logic",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 248,
+    "coreArea": "Talent",
+    "prompt": "If one feature depends on another feature working first, what is this called?",
+    "options": [
+      {
+        "text": "Decoration",
+        "value": 0
+      },
+      {
+        "text": "Dependency",
+        "value": 1
+      },
+      {
+        "text": "Randomness",
+        "value": 0
+      },
+      {
+        "text": "Styling",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 249,
+    "coreArea": "Talent",
+    "prompt": "Which habit best supports strong tech talent development?",
+    "options": [
+      {
+        "text": "Consistent practice and reflection",
+        "value": 1
+      },
+      {
+        "text": "Waiting to feel perfect",
+        "value": 0
+      },
+      {
+        "text": "Avoiding all errors",
+        "value": 0
+      },
+      {
+        "text": "Copying without understanding",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "order": 250,
+    "coreArea": "Talent",
+    "prompt": "What best defines strong tech talent potential in a student?",
+    "options": [
+      {
+        "text": "Already knowing every tool",
+        "value": 0
+      },
+      {
+        "text": "Being perfect from day one",
+        "value": 0
+      },
+      {
+        "text": "Showing curiosity, logic, adaptability, and problem-solving ability",
+        "value": 1
+      },
+      {
+        "text": "Never making mistakes",
+        "value": 0
+      }
+    ]
+  }
+]

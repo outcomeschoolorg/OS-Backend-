@@ -3,10 +3,11 @@ const cors = require("cors");
 const dotenv = require("dotenv");
 const mongoose = require('mongoose');
 
-dotenv.config(); // ← Move this to the top!
+dotenv.config();
 
 const PORT = process.env.PORT || 5001;
 const app = express();
+const dbUri = process.env.URI;
 
 // Middlewares
 const normalizeOrigin = (value) => {
@@ -34,13 +35,11 @@ const corsOptions = {
 app.use(cors(corsOptions));
 app.options("/{*path}", cors(corsOptions));
 
-app.use(express.json());                    // Parse JSON bodies
-app.use(express.urlencoded({ extended: true })); // Parse ormData & URL-encoded bodies ← This fixes your error!
-
-// Remove body-parser completely — not needed anymore
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
 
 // Routes
-const { rout } = require("./Router"); // Make sure this file exports 'rout' correctly
+const { rout } = require("./Router");
 app.use("/", rout);
 
 // Test route
@@ -83,7 +82,6 @@ const mountPreworkRoutes = async () => {
 mongoose.set('strictQuery', true);
 
 const bootstrap = async () => {
-  const dbUri = process.env.URI;
   if (!dbUri) {
     throw new Error('Missing DB connection string. Set URI in environment variables.');
   }
