@@ -92,6 +92,7 @@ const adminLogin = (req, res) => {
             res.status(201).json({
               status: true,
               message: "Login Successful",
+              token,
               data,
             });
           } else {
@@ -132,6 +133,7 @@ const getUser = async (req, res) => {
       .then((data) => {
         res.status(200).json({
           status: true,
+          token: req.authToken,
           data,
           message: "User profile fetched",
         });
