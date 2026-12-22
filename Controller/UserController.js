@@ -96,28 +96,28 @@ const adminLogin = (req, res) => {
               data,
             });
           } else {
-            res.status(203).json({
+            res.status(401).json({
               status: false,
-              message: " Password is incorrect",
+              message: "Email or password is incorrect",
             });
           }
         } catch (error) {
           console.error(error);
-          res.status(203).json({
+          res.status(500).json({
             status: false,
             message: "An error occurred while processing your request",
           });
         }
       } else {
-        res.status(203).json({
+        res.status(401).json({
           status: false,
-          message: "Email does not match any account",
+          message: "Email or password is incorrect",
         });
       }
     })
     .catch((err) => {
       console.error(err);
-      res.status(203).json({
+      res.status(500).json({
         status: false,
         message: "An error occurred while processing your request",
       });
