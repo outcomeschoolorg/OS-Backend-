@@ -90,6 +90,7 @@ const adminLogin = (req, res) => {
             data.password = "";
             res.cookie("os_token", token, buildAuthCookieOptions());
             res.status(201).json({
+              token, // the portal sends this back in the Authorization header
               status: true,
               message: "Login Successful",
               data,
@@ -191,9 +192,16 @@ const DeleteManagement = (req, res) => {
   const { _id } = req.params;
 
   adminOutCome
-    .deleteOne({ _id })
+    .deleteOne({ _id, role: "management" })
 
     .then((data) => {
+      if (data.deletedCount === 0) {
+        return res.status(404).json({
+          status: false,
+          message: "Management not found",
+        });
+      }
+
       res.status(201).json({
         status: true,
         message: "Management deleted successfully.",
@@ -270,9 +278,16 @@ const deleteStudent = (req, res) => {
   const { _id } = req.params;
 
   adminOutCome
-    .deleteOne({ _id })
+    .deleteOne({ _id, role: "student" })
 
     .then((data) => {
+      if (data.deletedCount === 0) {
+        return res.status(404).json({
+          status: false,
+          message: "Student not found",
+        });
+      }
+
       res.status(201).json({
         status: true,
         message: "Student deleted successfully.",
@@ -290,9 +305,16 @@ const deleteInstructor = (req, res) => {
   const { _id } = req.params;
 
   adminOutCome
-    .deleteOne({ _id })
+    .deleteOne({ _id, role: "instructor" })
 
     .then((data) => {
+      if (data.deletedCount === 0) {
+        return res.status(404).json({
+          status: false,
+          message: "Instructor not found",
+        });
+      }
+
       res.status(201).json({
         status: true,
         message: "Instructor deleted successfully.",
@@ -345,8 +367,8 @@ const editManagement = async (req, res) => {
     }
     // If password is empty or not sent → do NOT update it (keeps old password)
 
-    const updatedUser = await adminOutCome.findByIdAndUpdate(
-      _id,
+    const updatedUser = await adminOutCome.findOneAndUpdate(
+      { _id, role: "management" },
       updateData,
       { new: true, runValidators: true }, // Returns updated doc + validates
     );
