@@ -14,6 +14,7 @@ const adminOutComeSchema = new mongoose.Schema({
  
   password: {
     type: String,
+    select: false, // never returned unless a query asks for "+password"
   },
   role: {
     type: String,
