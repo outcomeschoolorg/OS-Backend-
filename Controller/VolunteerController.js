@@ -1,9 +1,39 @@
+const mongoose = require("mongoose");
 const Volunteer = require("../Model/VolunteerModel");
 
 
 const userVolunteer = async (req, res) => {
   try {
-    const volunteer = new Volunteer(req.body);
+    const {
+      fullName,
+      preferredName,
+      pronouns,
+      email,
+      volunteeringType,
+      recommendedProgram,
+      languages,
+      expertise,
+      portfolio,
+    } = req.body || {};
+
+    if (typeof fullName !== 'string' || !fullName.trim() || typeof email !== 'string' || !email.trim()) {
+      return res.status(400).json({
+        status: false,
+        message: 'Full name and email are required',
+      });
+    }
+
+    const volunteer = new Volunteer({
+      fullName,
+      preferredName,
+      pronouns,
+      email,
+      volunteeringType,
+      recommendedProgram,
+      languages,
+      expertise,
+      portfolio,
+    });
     await volunteer.save();
     res.status(201).json({
         status  : true,
@@ -20,9 +50,9 @@ const userVolunteer = async (req, res) => {
       });
     }
     if (error.code === 11000) {
-      return res.status(409).json({ message: 'This email is already registered' });
+      return res.status(409).json({ status: false, message: 'This email is already registered' });
     }
-    res.status(500).json({ message: 'Server error' });
+    res.status(500).json({ status: false, message: 'Server error' });
   }
 };
 

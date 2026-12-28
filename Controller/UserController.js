@@ -1,8 +1,8 @@
-const nodemailer = require("nodemailer");
 const bcrypt = require("bcrypt");
 const dotenv = require("dotenv");
 const { compare } = require("bcrypt");
 const jwt = require("jsonwebtoken");
+const validator = require("validator");
 const adminOutCome = require("../Model/UserModel");
 
 dotenv.config();
@@ -13,6 +13,9 @@ const buildAuthCookieOptions = () => ({
   secure: process.env.NODE_ENV === "production",
   maxAge: 12 * 60 * 60 * 1000,
 });
+
+const MIN_PASSWORD_LENGTH = 8;
+const isText = (value) => typeof value === "string" && value.trim() !== "";
 
 const userRegister = async (req, res) => {
   try {
@@ -29,7 +32,22 @@ const userRegister = async (req, res) => {
       position,
     } = req.body;
 
-    const existingUser = await adminOutCome.findOne({ $or: [{ email }] });
+    // Only plain strings: an object here would reach MongoDB as a query operator
+    if (!isText(fullName) || !isText(email) || !validator.isEmail(email.trim())) {
+      return res.status(400).json({
+        status: false,
+        message: "A name and a valid email are required",
+      });
+    }
+
+    if (typeof password !== "string" || password.length < MIN_PASSWORD_LENGTH) {
+      return res.status(400).json({
+        status: false,
+        message: `Password must be at least ${MIN_PASSWORD_LENGTH} characters`,
+      });
+    }
+
+    const existingUser = await adminOutCome.findOne({ email: email.trim() });
 
     if (existingUser) {
       return res.status(400).json({
@@ -59,6 +77,12 @@ const userRegister = async (req, res) => {
       message: "Account created successfully",
     });
   } catch (err) {
+    if (err.code === 11000) {
+      return res.status(400).json({
+        status: false,
+        message: "Email already exists",
+      });
+    }
     console.error(err);
     res.status(500).json({
       status: false,
@@ -68,10 +92,17 @@ const userRegister = async (req, res) => {
 };
 
 const adminLogin = (req, res) => {
-  const { email, password } = req.body;
+  const { email, password } = req.body || {};
+
+  if (!isText(email) || typeof password !== "string") {
+    return res.status(400).json({
+      status: false,
+      message: "Email and password are required",
+    });
+  }
 
   adminOutCome
-    .findOne({ email })
+    .findOne({ email: email.trim() })
     .select("+password")
     .exec()
     .then(async (data) => {
@@ -96,28 +127,28 @@ const adminLogin = (req, res) => {
               data,
             });
           } else {
-            res.status(203).json({
+            res.status(401).json({
               status: false,
-              message: " Password is incorrect",
+              message: "Email or password is incorrect",
             });
           }
         } catch (error) {
           console.error(error);
-          res.status(203).json({
+          res.status(500).json({
             status: false,
             message: "An error occurred while processing your request",
           });
         }
       } else {
-        res.status(203).json({
+        res.status(401).json({
           status: false,
-          message: "Email does not match any account",
+          message: "Email or password is incorrect",
         });
       }
     })
     .catch((err) => {
       console.error(err);
-      res.status(203).json({
+      res.status(500).json({
         status: false,
         message: "An error occurred while processing your request",
       });
@@ -361,6 +392,12 @@ const editManagement = async (req, res) => {
 
     // Only hash and update password if it's provided and not empty
     if (password && password.trim() !== "") {
+      if (password.trim().length < MIN_PASSWORD_LENGTH) {
+        return res.status(400).json({
+          status: false,
+          message: `Password must be at least ${MIN_PASSWORD_LENGTH} characters`,
+        });
+      }
       const salt = await bcrypt.genSalt(10);
       const hashedPassword = await bcrypt.hash(password.trim(), salt);
       updateData.password = hashedPassword;
@@ -386,6 +423,12 @@ const editManagement = async (req, res) => {
       // data: updatedUser, // Optional: send back updated user (avoid sending password!)
     });
   } catch (err) {
+    if (err.code === 11000) {
+      return res.status(400).json({
+        status: false,
+        message: "Email already exists",
+      });
+    }
     console.error("Error editing management user:", err);
 
     res.status(500).json({

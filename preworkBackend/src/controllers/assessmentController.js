@@ -181,6 +181,11 @@ export const saveAnswer = async (req, res) => {
   const allowed = attempt.questionIds.some((id) => String(id) === String(questionId));
   if (!allowed) return res.status(400).json({ message: 'Question not part of this attempt' });
 
+  const question = await Question.findById(questionId).select('options');
+  if (!question?.options.some((option) => option.value === selectedValue)) {
+    return res.status(400).json({ message: 'selectedValue is not one of the options' });
+  }
+
   const idx = attempt.answers.findIndex((a) => String(a.question) === String(questionId));
   if (idx >= 0) {
     attempt.answers[idx].selectedValue = selectedValue;

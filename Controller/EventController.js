@@ -66,10 +66,21 @@ const DeleteEvent = (req, res) => {
 const EditEvent =(req,res)=>{
     const { _id } = req.params;
     const { title, blog, location, time, date } = req.body;
-    const imageUrls = req.files.map((file) => file.path);
-   
-    outcomeSchoolEvent.findByIdAndUpdate(_id,{ title, blog, location, time, date, image: imageUrls })
+    const imageUrls = (req.files || []).map((file) => file.path);
+    const update = { title, blog, location, time, date };
+
+    // Without new uploads, keep the images already saved
+    if (imageUrls.length > 0) update.image = imageUrls;
+
+    outcomeSchoolEvent.findByIdAndUpdate(_id, update)
         .then(data => {
+            if (!data) {
+                return res.status(404).json({
+                    status: false,
+                    message: "Event not found",
+                })
+            }
+
             res.status(201).json({
                 status: true,
                 message: "Event Editing successful",
@@ -86,15 +97,20 @@ const EditEvent =(req,res)=>{
 
 const eventDetail = (req, res)=>{
 
-    const _id = req.params   
+    const { _id } = req.params;
 
-    outcomeSchoolEvent.findOne({_id })
+    outcomeSchoolEvent.findById(_id)
         .then(data => {
             if (data) {
                 res.status(200).send({
                     status: true,
                     message: "Successful in getting Event Details ",
                     data
+                })
+            } else {
+                res.status(404).send({
+                    status: false,
+                    message: "Event not found",
                 })
             }
         }).catch(err => {

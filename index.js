@@ -7,6 +7,8 @@ dotenv.config();
 
 const PORT = process.env.PORT || 5001;
 const app = express();
+app.disable("x-powered-by");
+app.set("trust proxy", 1); // Render sits in front of the app
 const dbUri = process.env.URI;
 
 // Middlewares
@@ -27,7 +29,9 @@ const corsOptions = {
     if (!origin || allowedOrigins.includes(origin)) {
       return callback(null, true);
     }
-    return callback(new Error(`CORS blocked for origin: ${origin}`));
+    const error = new Error("Origin not allowed");
+    error.status = 403;
+    return callback(error);
   },
   credentials: true,
 };
@@ -40,6 +44,7 @@ app.use(express.urlencoded({ extended: true }));
 
 // Routes
 const { rout } = require("./Router");
+const { loginLimiter } = require("./MiddleWare/RateLimit");
 app.use("/", rout);
 
 // Test route
@@ -68,6 +73,7 @@ const mountPreworkRoutes = async () => {
     import('./preworkBackend/src/middleware/errorMiddleware.js'),
   ]);
 
+  app.use(['/auth/login', '/api/auth/login'], loginLimiter);
   app.use('/auth', authRoutes);
   app.use('/api/auth', authRoutes);
   app.use('/assessment', assessmentRoutes);
@@ -84,6 +90,10 @@ mongoose.set('strictQuery', true);
 const bootstrap = async () => {
   if (!dbUri) {
     throw new Error('Missing DB connection string. Set URI in environment variables.');
+  }
+
+  if (!process.env.JWT_SECRET) {
+    throw new Error('Missing JWT_SECRET. Set it in environment variables.');
   }
 
   await mountPreworkRoutes();
