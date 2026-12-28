@@ -13,7 +13,7 @@ export const calculateScores = ({ questions, answers }) => {
   answers.forEach((answer) => {
     const q = byQuestion.get(String(answer.question));
     if (!q) return;
-    areaRaw.get(q.coreArea).achieved += answer.selectedValue;
+    areaRaw.get(q.coreArea).achieved += Math.min(answer.selectedValue, Math.max(...q.options.map((o) => o.value)));
   });
 
   const areaScores = CORE_AREAS.map((area) => {

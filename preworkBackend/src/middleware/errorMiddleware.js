@@ -3,7 +3,10 @@ export const notFound = (req, res) => {
 };
 
 export const errorHandler = (err, req, res, next) => {
-  console.error(err);
-  const status = res.statusCode && res.statusCode !== 200 ? res.statusCode : 500;
-  res.status(status).json({ message: err.message || 'Server error' });
+  const badInput = ['CastError', 'ValidationError', 'MulterError'].includes(err.name);
+  const status = err.status || err.statusCode || (badInput ? 400 : 500);
+  if (status >= 500) console.error(err);
+  // Internal details stay in the log
+  const message = status >= 500 ? 'Server error' : badInput && err.name !== 'MulterError' ? 'Invalid request' : err.message;
+  res.status(status).json({ status: false, message });
 };

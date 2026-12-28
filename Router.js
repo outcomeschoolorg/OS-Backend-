@@ -3,6 +3,7 @@ const { addBlog, EditBlog, DeleteBlog, getBlog, blogDetail, uploadImage } = requ
 const { upload } = require('./Upload');
 const { eventDetail, EditEvent, DeleteEvent, getEvent, addEvent } = require('./Controller/EventController');
 const { verifyUser, requireRole, authorizeRegistration } = require('./MiddleWare/MiddWare');
+const { loginLimiter } = require('./MiddleWare/RateLimit');
 const { userRegister, adminLogin, adminLogout, getUser, getManagement, DeleteManagement, editManagement, getStudents, deleteStudent, deleteInstructor, getInstructor, getStudentDetails, getInstructorDetails } = require('./Controller/UserController');
 const { userVolunteer, getVolunteerDetails, getAllVolunteers, deleteVolunteer } = require('./Controller/VolunteerController');
 const { userCareerQuiz, getCareerQuizDetails, getAllCareerQuiz, deleteCareerQuiz } = require('./Controller/CareerQuizController');
@@ -35,7 +36,7 @@ rout.get("/eventDetail/:_id",  eventDetail )
 
 //  
 rout.post("/userRegister", authorizeRegistration, userRegister )
-rout.post("/login", adminLogin )
+rout.post("/login", loginLimiter, adminLogin )
 rout.post("/logout", adminLogout )
 rout.get("/getUser",verifyUser ,getUser )
 
@@ -56,7 +57,7 @@ rout.get("/getInstructorDetails/:id", staffOnly, getInstructorDetails )
 rout.post("/volunteers", userVolunteer )
 rout.get("/getVolunteerDetails/:id", staffOnly , getVolunteerDetails )
 rout.get("/getAllVolunteers", staffOnly , getAllVolunteers )
-rout.delete("/deleteVolunteer/:_id", staffOnly, deleteVolunteer )
+rout.delete("/deleteVolunteer/:id", staffOnly, deleteVolunteer )
 
 // quiz user outcome school  userVolunteer, getVolunteerDetails, deleteVolunteer, getAllVolunteers
 rout.post("/CareerQuiz", userCareerQuiz )

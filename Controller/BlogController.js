@@ -91,6 +91,13 @@ const EditBlog = async (req, res) => {
         // Get existing blog to merge images
         const existingBlog = await outcomeSchoolBlog.findById(_id);
         
+        if (!existingBlog) {
+            return res.status(404).json({
+                status: false,
+                message: "Blog not found",
+            });
+        }
+
         // Handle new uploaded images
         const newImageUrls = req.files ? req.files.map((file) => file.path) : [];
         
@@ -103,7 +110,12 @@ const EditBlog = async (req, res) => {
         }
         
         // Combine existing and new images
-        const allImages = [...existingImageUrls, ...newImageUrls];
+        let allImages = [...existingImageUrls, ...newImageUrls];
+
+        // Nothing sent about images: keep the ones already saved
+        if (!existingImages && newImageUrls.length === 0) {
+            allImages = existingBlog.image;
+        }
 
         await outcomeSchoolBlog.findByIdAndUpdate(_id, { 
             title, 
@@ -129,15 +141,20 @@ const EditBlog = async (req, res) => {
 
 const blogDetail = (req, res)=>{
 
-    const _id = req.params   
+    const { _id } = req.params;
 
-    outcomeSchoolBlog.findOne({_id })
+    outcomeSchoolBlog.findById(_id)
         .then(data => {
             if (data) {
                 res.status(200).send({
                     status: true,
                     message: "Successful in getting Blog Details ",
                     data
+                })
+            } else {
+                res.status(404).send({
+                    status: false,
+                    message: "Blog not found",
                 })
             }
         }).catch(err => {
